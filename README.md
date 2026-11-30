@@ -310,6 +310,56 @@ Type `help` in the game for the full list.
 
 Combat sounds are mixed from free-to-use (CC0) sounds by [Kenney](https://kenney.nl), and by artisticdude and rubberduck on [OpenGameArt](https://opengameart.org). The spells are made from lentikula's [Basic Spell Impacts](https://lentikula.itch.io/freecc0-basic-spell-impacts-sfx) and Julien Matthey's [fireball](https://opengameart.org/content/fireball-1), both CC0.
 
+Many fight sounds come from [Freesound](https://freesound.org), shared under CC0 (none of them AI-made): real recordings and sound effects made for games, chosen by ear on pick boards:
+
+- the female hero's grunt: [grunt.wav](https://freesound.org/people/Reitanna/sounds/242623/) by Reitanna
+- the body falling when you die: [Body falling](https://freesound.org/people/NeoSpica/sounds/504617/) by NeoSpica
+- a ward: [shield guard](https://freesound.org/people/nekoninja/sounds/370203/) by nekoninja
+- poison: [Acid Bubbling.wav](https://freesound.org/people/spookymodem/sounds/202094/) by spookymodem
+- burning: [Flame Burst](https://freesound.org/people/magnuswaker/sounds/592572/) by magnuswaker
+- a stun: [Metal Shovel Impact SFX](https://freesound.org/people/Sadiquecat/sounds/718750/) by Sadiquecat
+- a monster dying: [Monster Attack](https://freesound.org/people/qubodup/sounds/442957/) by qubodup
+- the male hero's battle cry: [Grunts.wav](https://freesound.org/people/AbuNijmeh/sounds/319104/) by AbuNijmeh
+- the female hero's battle cry: [female grunts breaths](https://freesound.org/people/martian/sounds/218908/) by martian
+- a boss's warning: [Sword draw unsheathe](https://freesound.org/people/SamsterBirdies/sounds/581594/) by SamsterBirdies
+- your pet's strike: [monster bite](https://freesound.org/people/LucasDuff/sounds/467701/) by LucasDuff
+- the Demon's last cry: [Die.wav](https://freesound.org/people/89o/sounds/434129/) by 89o
+- the sword: [Sword Hit](https://freesound.org/people/qubodup/sounds/442769/) by qubodup
+- the scythe: [Hit Swing Sword Small 3](https://freesound.org/people/CogFireStudios/sounds/547041/) by CogFireStudios
+- a critical hit: [Headshot sound](https://freesound.org/people/MadPanCake/sounds/660769/) by MadPanCake
+- the male hero's last cry: [Character Death](https://freesound.org/people/randbsoundbites/sounds/796567/) by randbsoundbites
+- the alert: [Gunpoint](https://freesound.org/people/LilMati/sounds/527850/) by LilMati
+- a roar: [Goblin Scream](https://freesound.org/people/qubodup/sounds/442816/) by qubodup
+- a boss appearing: [shadowBoss_attack.wav](https://freesound.org/people/rafaelzimrp/sounds/570858/) by rafaelzimrp
+- Dragon Kick: [Big Punch with whoosh](https://freesound.org/people/Paul368/sounds/322250/) by Paul368
+- Counter: [Block.mp3](https://freesound.org/people/FlameEagle/sounds/131142/) by FlameEagle
+- Apocalypse: [massive explosion](https://freesound.org/people/Hugofski/sounds/177556/) by Hugofski
+- Withering Curse: [Demonic Whisper](https://freesound.org/people/Magnesus/sounds/438989/) by Magnesus
+- Call of the Wild: [Đại Bàng Trên Không](https://freesound.org/people/SieuAmThanh/sounds/556575/) by SieuAmThanh
+- Snare: [Bear Trap](https://freesound.org/people/ThePriest909/sounds/278203/) by ThePriest909
+- Pocket Sand: [OsVaDuThDustThrowThud.wav](https://freesound.org/people/The_Sean_/sounds/340307/) by The_Sean_
+- Shadowstep: [Shirt Whoosh 1.wav](https://freesound.org/people/saturdaysoundguy/sounds/391448/) by saturdaysoundguy
+- Rally: [Horn002.wav](https://freesound.org/people/freefire66/sounds/175946/) by freefire66
+- One-Two: [punch.wav](https://freesound.org/people/Ekokubza123/sounds/104183/) by Ekokubza123
+- Hellfire: [Fire Spell](https://freesound.org/people/qubodup/sounds/442871/) by qubodup, with [Fire - Rpg](https://freesound.org/people/colorsCrimsonTears/sounds/563541/) by colorsCrimsonTears
+- Raise Dead: ["Ascend With Us" creepy whisper](https://freesound.org/people/BFMGames/sounds/171102/) by BFMGames
+- Bone Spear: [bone break_5.wav](https://freesound.org/people/Vinni_R/sounds/630594/) by Vinni_R, with [whisper.wav](https://freesound.org/people/IanStarGem/sounds/341841/) by IanStarGem
+- Plague: [whispers.mp3](https://freesound.org/people/ThePig01/sounds/588669/) by ThePig01, with [Shitflies.wav](https://freesound.org/people/dermoid_cyst/sounds/531235/) by dermoid_cyst
+- Soul Harvest: [whisper trail 1.ogg](https://freesound.org/people/sleepCircle/sounds/22328/) by sleepCircle
+- Beast Bond: [purring cat](https://freesound.org/people/mag__/sounds/696803/) by mag__
+- Shield of Kings: [SHIELDHIT1.wav](https://freesound.org/people/fonografico/sounds/636103/) by fonografico, with [Choir of Voices - Single Chord](https://freesound.org/people/bone666138/sounds/274121/) by bone666138
+- Haymaker: [punch.mp3](https://freesound.org/people/hamzasolom20/sounds/685863/) by hamzasolom20
+- Second Wind: [Bouncing Power Up 1_4](https://freesound.org/people/Joao_Janz/sounds/478343/) by Joao_Janz
+- Smite: [Light Magic - Rpg 1](https://freesound.org/people/colorsCrimsonTears/sounds/641897/) by colorsCrimsonTears
+- Unleashed: [Goblin Growl](https://freesound.org/people/qubodup/sounds/442817/) by qubodup
+- Drain Life: [Strange Ability Echo](https://freesound.org/people/qubodup/sounds/827665/) by qubodup
+- Aimed Shot: [arrow_damage.wav](https://freesound.org/people/braqoon/sounds/161098/) by braqoon
+- Smoke Bomb: [Smoke Poof](https://freesound.org/people/sushiman2000/sounds/643876/) by sushiman2000
+- Royal Decree: [Angel Reveal.wav](https://freesound.org/people/MarknKris1996/sounds/608892/) by MarknKris1996
+- Judgement: [Light Magic - Rpg 1](https://freesound.org/people/colorsCrimsonTears/sounds/641897/) by colorsCrimsonTears, with [Magic chorus](https://freesound.org/people/punisherdan/sounds/444455/) by punisherdan
+- Feral Frenzy: [Goblin Snarl](https://freesound.org/people/qubodup/sounds/442815/) by qubodup
+- Howl: [Demon Giant Howl.wav](https://freesound.org/people/Bananaboatman33/sounds/257635/) by Bananaboatman33
+
 © 2026 A-Theme. All rights reserved. You're welcome to play it, stream it and share videos of it; copying, modifying or redistributing any part of it needs permission. See [LICENSE](LICENSE). Copies published earlier under the MIT License keep that license.
 
 <div align="center"><br><sub>Hold the lamp and hold the line; the dark below is not the dark you mind.</sub></div>
