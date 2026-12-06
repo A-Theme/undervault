@@ -25,6 +25,7 @@ Every room is written prose. Every command is a word you type, or a button you t
 - **100 seeded floors**, 25 story bosses, the crossing to Solenne, **11 side dungeons** with four **difficulty tiers** up to Nightmare, an endless **Abyss**, random **champions**, and **Winston the Wanderer**, who turns up when you least expect him
 - **Bosses you learn to read**: every keeper warns you before it strikes, with its own pose and its own answer (**Defend**, **Dodge**, or break it with a skill or a stun), a feint that punishes answering on autopilot, a signature move to beat once a fight, and **Footing** to knock out from under it. Each book's last keeper has more: lanterns to relight, faces to free, strands to cut. Champions have warnings, a feint and Footing too
 - A **Lore Book** with every chapter you have reached and a portrait of everyone in it
+- **Collectible cards** in a binder (type `cards`): a card for every person, place and keeper in each book, the twelve classes, every pet, and every monster in the **Bestiary** — earned as you play and **gilded** by mastery. Nobody hands you their card: everyone has a small puzzle of their own to solve first. Any card can be saved as a picture or shared, and there is a card for every Winston you meet
 - **12 classes**, 96 skills (eight a class, four carried at a time and swapped at the Temple), talents, and **titles** that grow from Squire to God-Slayer
 - **Loot you can see**: every weapon, suit of armor, helm and pair of boots shows up on your pixel-art hero; rare **legendaries**, class **sets**, and one-of-a-kind pieces from the keepers
 - **Chests** from rusty to legendary, each with its own opening
@@ -34,6 +35,7 @@ Every room is written prose. Every command is a word you type, or a button you t
 - On a **wide screen**, your hero card sits beside the story (you in your gear, your pet, and what you are fighting), and every monster's picture shows beside its name in the story
 - **Sign in with Google or Discord** to keep your heroes, friends and name on every device (cloud saves)
 - **Play with friends**: add friends by code, see who is online, talk in the **Common Room** (a chatroom for everyone, with the last day kept), send them your seed to race or play live together, or invite them to a **raid** as a party of four. No one free? The ghosts of your line fill the empty seats
+- **Play inside Discord**: the game also runs as a Discord Activity (Luna) — launch it in a server and everyone who joins your session shares the same dungeon seed
 - A **legacy** that outlasts your heroes: heirlooms that grow with whoever carries them, a family crypt with a card for every fallen Hardcore hero, ghosts who wait where they fell, and the **Echo Hall** of every keeper you have beaten
 - An online **leaderboard** for the Abyss, a **daily dungeon**, **Hardcore mode**
 - Installs on your phone and **plays offline**
@@ -48,7 +50,7 @@ Every room is written prose. Every command is a word you type, or a button you t
 
 ## Play
 
-**Book I is free:** the whole first story, floors 1 to 20, seven side dungeons and the endless Abyss. Books II to V, their dungeons, side challenges and raids are the **full game**: CA$6.99 (about US$5) on the website unlocks it everywhere, every browser and the Android app; or buy it inside the Android app for that app alone. The store opened on **Tuesday 24 November 2026**. Every account made before then, and every hero on its own device before then, is a **Founder** and keeps Books I to IV for good. Book V, *The Quiet Kingdom*, came out the same evening and comes with the full game: twenty floors under Marrowgate, a city where nobody speaks above a whisper, three side challenges and two new raids.
+**Book I is free:** the whole first story, floors 1 to 20, seven side dungeons and the endless Abyss. Book I also has one true raid, **The Last Hum**, free for everyone once Book I is finished (heroes of level 22 and up). Books II to V, their dungeons, side challenges and the other raids are the **full game**: CA$6.99 (about US$5) on the website unlocks it everywhere, every browser and the Android app; or buy it inside the Android app for that app alone. The store opened on **Tuesday 24 November 2026**. Every account made before then, and every hero on its own device before then, is a **Founder** and keeps Books I to IV for good. Book V, *The Quiet Kingdom*, came out the same evening and comes with the full game: twenty floors under Marrowgate, a city where nobody speaks above a whisper, three side challenges and two new raids.
 
 | Where | How |
 |---|---|
@@ -313,7 +315,7 @@ Every dungeon is built from its seed, so a friend on the same seed gets the same
 
 ### Raids
 
-Six raids, each a short dungeon with a mega boss and a long story of its own (the hardest is **Lily's Everlasting Summer**, which opens once you have faced Lily in Book IV; Book V adds **the Hundred Hushed** and **the Boy Who Stayed**), for a party of 2 to 4 friends playing at the same time (built for four). One of you forms a party from the Expeditions screen and shares its five-letter code; when everyone is in, the leader starts. The boss's health is shared by the whole party, but its blows land on each of you, so a smaller party takes a beating. Defend against its cataclysms, deal with its helpers, and finish it before it loses patience. Everyone who hurt it gets their own loot, and clearing a raid earns a title. No one free? **Raid with ghosts**: Old Mott wakes the ghosts of your line, your own fallen Hardcore heroes first, then old keepers from the cemetery, to fill the empty seats. They strike beside you, a healer among them, and work offline too.
+Seven raids, each a short dungeon with a mega boss and a long story of its own (the first is **The Last Hum**, the free Book I raid: the Untold Swarm in the Mycelial Deep, open from level 22 once Book I is finished — the first clear earns *Amory's Last Whisper* and the title *Who Answered the Hum*; the hardest is **Lily's Everlasting Summer**, which opens once you have faced Lily in Book IV; Book V adds **the Hundred Hushed** and **the Boy Who Stayed**), for a party of 2 to 4 friends playing at the same time (built for four). One of you forms a party from the Expeditions screen and shares its five-letter code; when everyone is in, the leader starts. The boss's health is shared by the whole party, but its blows land on each of you, so a smaller party takes a beating. Defend against its cataclysms, deal with its helpers, and finish it before it loses patience. Everyone who hurt it gets their own loot, and clearing a raid earns a title. No one free? **Raid with ghosts**: Old Mott wakes the ghosts of your line, your own fallen Hardcore heroes first, then old keepers from the cemetery, to fill the empty seats. They strike beside you, a healer among them, and work offline too. On a wide screen a raid fight opens in a **battle window**: your party facing the boss in the old turn-based way, every skill of every class with its own animation, damage numbers floating up, and each raid fought in front of its own backdrop, painted from its lore.
 
 ## The Abyss and the leaderboard
 
@@ -332,6 +334,7 @@ Beat the Sovereign and the Gate opens onto **the Abyss**: endless floors where t
 | Town | `talk`, `list`, `buy <#>`, `sell <#>`, `sell junk`, `upgrade`, `reforge`, `train`, `stash`, `bounties`, `fortune`, `polish <charm>`, `contract` |
 | You | `score`, `skills`, `talents`, `pet`, `journal`, `title`, `trials`, `leaderboard` |
 | Legacy | `crypt` (at Old Mott's), `bequeath`, `claim`, `takeback`, `grave <n>`; the Echo Hall is on the Expeditions screen |
+| Cards | `cards` (your binder; also `bestiary`, `binder`, `collection`) |
 | Account | Menu > General > **Sign in** (Google or Discord): cloud saves, your friends and name on every device |
 | Friends | `friends` (your code and player name, add a friend, send them your seed or raid party), `friend add CODE`, `friend accept` |
 | Story | `quests` (the Expeditions screen), `recap` (the story so far), `opening` (the opening again), `lanterns` (why they matter), `talk` to the townsfolk for missions |
