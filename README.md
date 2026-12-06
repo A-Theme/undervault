@@ -21,8 +21,8 @@ Fight, loot, tame beasts and descend beneath Emberfall to relight the failing se
 
 Every room is written prose. Every command is a word you type, or a button you tap. Tap any highlighted word in the text to act on it.
 
-- **A story in eight books, four of them here** (Books V to VIII are on the way, starting with *The Quiet Kingdom*): five chapters down to the Ember Throne, then **Book II: The Hunger Below**, five more acts beneath it, then **Book III**: the crossing to **Solenne**, a far kingdom, and five acts down the **Drowned Stair** beneath it, then **Book IV: The Lantern War**, five acts at war with the iron king of Kaldmark, and a garden at the top of the world where **Lily the Sweethang** keeps the stolen summers
-- **80 seeded floors**, 20 story bosses, the crossing to Solenne, **11 side dungeons** with four **difficulty tiers** up to Nightmare, an endless **Abyss**, random **champions**, and **Winston the Wanderer**, who turns up when you least expect him
+- **A story in eight books, five of them here** (Books VI to VIII are on the way): five chapters down to the Ember Throne, then **Book II: The Hunger Below**, five more acts beneath it, then **Book III**: the crossing to **Solenne**, a far kingdom, and five acts down the **Drowned Stair** beneath it, then **Book IV: The Lantern War**, five acts at war with the iron king of Kaldmark, and a garden at the top of the world where **Lily the Sweethang** keeps the stolen summers, then **Book V: The Quiet Kingdom**, twenty floors under Marrowgate, a city where nobody speaks above a whisper
+- **100 seeded floors**, 25 story bosses, the crossing to Solenne, **11 side dungeons** with four **difficulty tiers** up to Nightmare, an endless **Abyss**, random **champions**, and **Winston the Wanderer**, who turns up when you least expect him
 - **Bosses you learn to read**: every keeper warns you before it strikes, with its own pose and its own answer (**Defend**, **Dodge**, or break it with a skill or a stun), a feint that punishes answering on autopilot, a signature move to beat once a fight, and **Footing** to knock out from under it. Each book's last keeper has more: lanterns to relight, faces to free, strands to cut. Champions have warnings, a feint and Footing too
 - A **Lore Book** with every chapter you have reached and a portrait of everyone in it
 - **12 classes**, 96 skills (eight a class, four carried at a time and swapped at the Temple), talents, and **titles** that grow from Squire to God-Slayer
@@ -48,7 +48,7 @@ Every room is written prose. Every command is a word you type, or a button you t
 
 ## Play
 
-**Book I is free:** the whole first story, floors 1 to 20, seven side dungeons and the endless Abyss. Books II to IV, their dungeons and the raids are the **full game**: CA$6.99 (about US$5) on the website unlocks it everywhere, every browser and the Android app; or buy it inside the Android app for that app alone. The store opens on **Tuesday 24 November 2026** (6 pm Toronto time), and until then every book is free. Every account made before then, and every hero on its own device before then, is a **Founder** and keeps Books I to IV for good: sign in before then to be a Founder on every device. Book V, *The Quiet Kingdom*, comes out the same evening, with the full game: twenty floors under Marrowgate, a city where nobody speaks above a whisper, three side challenges and two new raids.
+**Book I is free:** the whole first story, floors 1 to 20, seven side dungeons and the endless Abyss. Books II to V, their dungeons, side challenges and raids are the **full game**: CA$6.99 (about US$5) on the website unlocks it everywhere, every browser and the Android app; or buy it inside the Android app for that app alone. The store opened on **Tuesday 24 November 2026**. Every account made before then, and every hero on its own device before then, is a **Founder** and keeps Books I to IV for good. Book V, *The Quiet Kingdom*, came out the same evening and comes with the full game: twenty floors under Marrowgate, a city where nobody speaks above a whisper, three side challenges and two new raids.
 
 | Where | How |
 |---|---|
@@ -141,7 +141,7 @@ Chests are described as what they are, and the better ones turn up deeper: rusty
 
 ## Bosses and beasts
 
-Twenty story bosses, across four books, guard the way down, and every side dungeon, the crossing, the Underside and the Abyss has its own. Here are the first nine. Each one gets a reveal when you find it.
+Twenty-five story bosses, across five books, guard the way down, and every side dungeon, the crossing, the Underside and the Abyss has its own. Here are the first nine. Each one gets a reveal when you find it.
 
 <p align="center"><img src="media/bosses.gif" alt="Book I's five keepers and four other bosses, animated: Grisholt, Mother Mycelia, the Bone Engine, Venn, the Sovereign, Mag Ratchet, Abbess Hild, the Auctioneer and the Herald" width="690"></p>
 
@@ -170,6 +170,44 @@ On a wide screen the story has the room it needs, with the map, your hero card (
 
 <p align="center"><img src="media/wide.png" alt="The wide-screen layout in Book IV: a scion in the war's gear walks the sappers' tunnels, the monsters' pictures beside their names in the story, and her hero card with her pet drake and the monsters" width="900"></p>
 
+## How it has grown
+
+Every picture in Undervault is drawn in code, and the art has been drawn again more than once. Each look is kept here, so you can see how the game has grown.
+
+<table>
+<tr><td width="200" valign="top"><b>3 October 2026</b><br>The first lantern: six classes, fifteen floors, small paper-doll heroes.</td>
+<td><img src="media/evolution/2026-10-03-first-lantern/banner.gif" alt="The first banner: six paper-doll heroes under the title, six classes and fifteen floors" width="640"></td></tr>
+<tr><td valign="top"><b>Late October</b><br>Twelve classes, and armour that changes how the dolls look, tier by tier.</td>
+<td><img src="media/evolution/2026-10-25-twelve-classes/classes.png" alt="The twelve classes as paper dolls in late October" width="640"></td></tr>
+<tr><td valign="top"><b>12 November</b><br>Four books, every class with its own face, and robes, helms and boots on the doll.</td>
+<td><img src="media/evolution/2026-11-12-detailed-dolls/classes.png" alt="The twelve classes as detailed dolls on 12 November, each with its own face" width="640"></td></tr>
+<tr><td valign="top"><b>Now</b><br>Drawn by hand at the monsters' size: the heroes, their weapons and armour, every monster of the story, and the townsfolk at rest with the tools of their trade.</td>
+<td><img src="media/classes.png" alt="The twelve classes drawn by hand, as they are now" width="640"></td></tr>
+</table>
+
+<details>
+<summary><b>More, side by side</b>: the game on a phone, the weapons and the bosses, then and now</summary>
+
+**The game on a phone**, 3 October and now:
+
+<p align="center"><img src="media/evolution/2026-10-03-first-lantern/gallery.png" alt="The game on a phone on 3 October 2026: the class picker, the Drowned Cellars, a fight with Grisholt, talents and the bounty board" width="440"> <img src="media/gallery.png" alt="The game on a phone now" width="440"></p>
+
+**Weapons**, 3 October, 12 November and now:
+
+<p align="center"><img src="media/evolution/2026-10-03-first-lantern/gear-weapons.png" alt="The weapon sheet on 3 October" width="290"> <img src="media/evolution/2026-11-12-detailed-dolls/gear-weapons.png" alt="The weapon sheet on 12 November" width="290"> <img src="media/gear-weapons.png" alt="The weapon sheet now" width="290"></p>
+
+**Book I's bosses**, late October, 12 November and now:
+
+<p align="center"><img src="media/evolution/2026-10-25-twelve-classes/bosses.gif" alt="Book I's bosses in late October" width="290"> <img src="media/evolution/2026-11-12-detailed-dolls/bosses.gif" alt="Book I's bosses on 12 November" width="290"> <img src="media/bosses.gif" alt="Book I's bosses now" width="290"></p>
+
+**The link preview**, then and now:
+
+<p align="center"><img src="media/evolution/2026-10-25-twelve-classes/og.png" alt="The link preview in late October" width="290"> <img src="media/evolution/2026-11-12-detailed-dolls/og.png" alt="The link preview on 12 November" width="290"> <img src="media/og.png" alt="The link preview now" width="290"></p>
+
+The older pictures are all in [`media/evolution/`](media/evolution/), one folder for each look.
+
+</details>
+
 ## The world
 
 > *Emberfall was built on a lid.*
@@ -180,7 +218,7 @@ Descend through the **Drowned Cellars**, the **Mycelial Deep**, the **Clockwork 
 
 Then the story goes on. Beneath the Throne, where the histories end, a stair goes down into **the Hunger Below**: the Unlit Stair, the Hall of the Fed where the Order's lost orphans still wait, the Archive of Ash, Arden's Watch, and the Heart of the Hunger itself. What Maren tells you when you set out depends on how you ended Book I.
 
-Then a ship comes. **Book III: Across the Ashen Sea** takes you to **Solenne**, a kingdom whose lanterns burn violet and whose people walk into the sea in their sleep, and down the **Drowned Stair** to the Hunger's second door. In **Book IV: The Lantern War**, the iron king of Kaldmark claims Emberfall and its Lantern by an old charter, and the war goes from the cellars to his frozen throne, and on to a garden at the top of the world where it is always summer.
+Then a ship comes. **Book III: Across the Ashen Sea** takes you to **Solenne**, a kingdom whose lanterns burn violet and whose people walk into the sea in their sleep, and down the **Drowned Stair** to the Hunger's second door. In **Book IV: The Lantern War**, the iron king of Kaldmark claims Emberfall and its Lantern by an old charter, and the war goes from the cellars to his frozen throne, and on to a garden at the top of the world where it is always summer. In **Book V: The Quiet Kingdom**, a ship sails west to **Marrowgate**, where nobody speaks above a whisper and something under the cathedral keeps every sound it hears.
 
 **[Read the full lore guide →](LORE.md)** (the spoilers are folded away)
 
@@ -275,7 +313,7 @@ Every dungeon is built from its seed, so a friend on the same seed gets the same
 
 ### Raids
 
-Four raids, each a short dungeon with a mega boss and a long story of its own (the hardest is **Lily's Everlasting Summer**, which opens once you have faced Lily in Book IV), for a party of 2 to 4 friends playing at the same time (built for four). One of you forms a party from the Expeditions screen and shares its five-letter code; when everyone is in, the leader starts. The boss's health is shared by the whole party, but its blows land on each of you, so a smaller party takes a beating. Defend against its cataclysms, deal with its helpers, and finish it before it loses patience. Everyone who hurt it gets their own loot, and clearing a raid earns a title. No one free? **Raid with ghosts**: Old Mott wakes the ghosts of your line, your own fallen Hardcore heroes first, then old keepers from the cemetery, to fill the empty seats. They strike beside you, a healer among them, and work offline too.
+Six raids, each a short dungeon with a mega boss and a long story of its own (the hardest is **Lily's Everlasting Summer**, which opens once you have faced Lily in Book IV; Book V adds **the Hundred Hushed** and **the Boy Who Stayed**), for a party of 2 to 4 friends playing at the same time (built for four). One of you forms a party from the Expeditions screen and shares its five-letter code; when everyone is in, the leader starts. The boss's health is shared by the whole party, but its blows land on each of you, so a smaller party takes a beating. Defend against its cataclysms, deal with its helpers, and finish it before it loses patience. Everyone who hurt it gets their own loot, and clearing a raid earns a title. No one free? **Raid with ghosts**: Old Mott wakes the ghosts of your line, your own fallen Hardcore heroes first, then old keepers from the cemetery, to fill the empty seats. They strike beside you, a healer among them, and work offline too.
 
 ## The Abyss and the leaderboard
 
