@@ -230,6 +230,8 @@ Some walls give themselves away to the right hero: newer stonework, a seam, a da
 
 Some things below Emberfall are too big for one lantern: **the Choir Below**, every keeper the water ever took, singing with one voice; **the Founders' Colossus**, the Order's first machine; and, under the Abyss, **the Maw** of the Hunger itself. They take a party of friends.
 
+Past the soft galleries of the Mycelial Deep, in the warm dark where Brother Amory sealed his hives in their own wax, is **the Last Hum**. Every unfinished piece of news the city never whispered into the comb has found a body there: **the Untold Swarm**, which does not hate you and only wants to be told. Two things stand on the way to it. In the Gallery of Unfinished News, **the Hum Without a Mouth** has listened to the hive for thirty years; it knows every voice in Emberfall and has none of its own, so it takes yours. In the Warm Comb Hall, **the Skep-Bearer**, a thrall in a coat of honeycomb, walks in circles under a beekeeper's yoke hung with living skeps, carrying the hive so that it can never be dropped. When both have fallen, the Swarm comes out of its comb to ask who you are, who went down and did not come up, and how the hymn ends, and only the truth hurts it. Where the Hum came apart there is a cell of comb sealed over a moment of quiet (**the Quiet Between**); where the yoke lay, the worn pin that held it on (**the Yoke-Pin of the Skep-Bearer**).
+
 ## A short bestiary
 
 | Where | Who |
