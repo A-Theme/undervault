@@ -154,7 +154,7 @@ Twenty-five story bosses, across five books, guard the way down, and every side 
 
 Every pet you buy, hatch or tame has its own sprite, and it changes when the pet evolves.
 
-<p align="center"><img src="media/pets.png" alt="All thirty-eight pets in their three forms, from Wolf Pup to Storm Petrel" width="900"></p>
+<p align="center"><img src="media/pets.png" alt="All forty-two pets, four of each one's eleven forms, from Wolf Pup to Lantern Bee" width="900"></p>
 
 ### Read the boss
 
