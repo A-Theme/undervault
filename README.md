@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="media/banner.gif" alt="Lanterns of the Undervault: the twelve classes as pixel-art heroes in glowing gear" width="860">
+<img src="media/readme-banner-1720x760.png" width="860" alt="Lanterns of the Undervault">
 
 **A text dungeon crawler in the old MUD style, built for your phone.**<br>
 Fight, loot, tame beasts and descend beneath Emberfall to relight the failing seals.
@@ -21,7 +21,8 @@ Fight, loot, tame beasts and descend beneath Emberfall to relight the failing se
 
 Every room is written prose. Every command is a word you type, or a button you tap. Tap any highlighted word in the text to act on it.
 
-- **A story in eight books, five of them here** (Books VI to VIII are on the way): five chapters down to the Ember Throne, then **Book II: The Hunger Below**, five more acts beneath it, then **Book III**: the crossing to **Solenne**, a far kingdom, and five acts down the **Drowned Stair** beneath it, then **Book IV: The Lantern War**, five acts at war with the iron king of Kaldmark, and a garden at the top of the world where **Lily the Sweethang** keeps the stolen summers, then **Book V: The Quiet Kingdom**, twenty floors under Marrowgate, a city where nobody speaks above a whisper
+- **A story in eight books, six of them here** (Books VII and VIII are on the way): five chapters down to the Ember Throne, then **Book II: The Hunger Below**, five more acts beneath it, then **Book III**: the crossing to **Solenne**, a far kingdom, and five acts down the **Drowned Stair** beneath it, then **Book IV: The Lantern War**, five acts at war with the iron king of Kaldmark, and a garden at the top of the world where **Lily the Sweethang** keeps the stolen summers, then **Book V: The Quiet Kingdom**, twenty floors under Marrowgate, a city where nobody speaks above a whisper, and **Book VI: The Hourglass Desert**, a desert book of caravans and sundials — the Sundial King, the Last Hour, Grandmother Noon and Sahl the Caravan-Master — with mounts to ride
+- **A whole new look**: the game's art has been redrawn from top to bottom — every hero, monster, boss and backdrop in a new pixel-art style. The pictures in this README are the game as it looks now
 - **100 seeded floors**, 25 story bosses, the crossing to Solenne, **11 side dungeons** with four **difficulty tiers** up to Nightmare, an endless **Abyss**, random **champions**, and **Winston the Wanderer**, who turns up when you least expect him
 - **Bosses you learn to read**: every keeper warns you before it strikes, with its own pose and its own answer (**Defend**, **Dodge**, or break it with a skill or a stun), a feint that punishes answering on autopilot, a signature move to beat once a fight, and **Footing** to knock out from under it. Each book's last keeper has more: lanterns to relight, faces to free, strands to cut. Champions have warnings, a feint and Footing too
 - A **Lore Book** with every chapter you have reached and a portrait of everyone in it
@@ -50,7 +51,7 @@ Every room is written prose. Every command is a word you type, or a button you t
 
 ## Play
 
-**Book I is free:** the whole first story, floors 1 to 20, seven side dungeons and the endless Abyss. Book I also has one true raid, **The Last Hum**, free for everyone once Book I is finished (heroes of level 22 and up). Books II to V, their dungeons, side challenges and the other raids are the **full game**: CA$6.99 (about US$5) on the website unlocks it everywhere, every browser and the Android app; or buy it inside the Android app for that app alone. The store opened on **Tuesday 24 November 2026**. Every account made before then, and every hero on its own device before then, is a **Founder** and keeps Books I to IV for good. Book V, *The Quiet Kingdom*, came out the same evening and comes with the full game: twenty floors under Marrowgate, a city where nobody speaks above a whisper, three side challenges and two new raids.
+**Book I is free:** the whole first story, floors 1 to 20, seven side dungeons and the endless Abyss. Book I also has one true raid, **The Last Hum**, free for everyone once Book I is finished (heroes of level 22 and up). Books II to VI, their dungeons, side challenges and the other raids are the **full game**: CA$6.99 (about US$5) on the website unlocks it everywhere, every browser and the Android app; or buy it inside the Android app for that app alone. The store opened on **Tuesday 24 November 2026**. Every account made before then, and every hero on its own device before then, is a **Founder** and keeps Books I to IV for good. Book V, *The Quiet Kingdom*, came out the same evening and comes with the full game: twenty floors under Marrowgate, a city where nobody speaks above a whisper, three side challenges and two new raids. Book VI, *The Hourglass Desert*, comes with the full game too: a desert book of caravans and sundials — Sahl the Caravan-Master, Grandmother Noon, the Sundial King and the Last Hour — with mounts to ride, and a new raid, the **Brass Colossus**.
 
 | Where | How |
 |---|---|
@@ -78,7 +79,7 @@ The command makes a *Lanterns of the Undervault* app that opens the game full-sc
 
 - **Controller**: the game plays with the Deck's controls (and any Xbox, PlayStation or Switch Pro controller in a browser). If the buttons do nothing, open the game's controller settings in Steam and pick the **Gamepad** layout.
 - **Artwork**: the installer saves Steam library art to `~/.local/share/undervault/art`. On the game's page, choose Properties > Customization (or Manage > Set custom artwork) to use it.
-- Run the command again to update the launcher, or add `-s -- --uninstall` after `bash` to remove it.
+- Run the command again to update the launcher.
 
 ### Playing with a controller
 
@@ -143,7 +144,7 @@ Chests are described as what they are, and the better ones turn up deeper: rusty
 
 ## Bosses and beasts
 
-Twenty-five story bosses, across five books, guard the way down, and every side dungeon, the crossing, the Underside and the Abyss has its own. Here are the first nine. Each one gets a reveal when you find it.
+Twenty-five story bosses, across six books, guard the way down, and every side dungeon, the crossing, the Underside and the Abyss has its own. Here are the first nine. Each one gets a reveal when you find it.
 
 <p align="center"><img src="media/bosses.gif" alt="Book I's five keepers and four other bosses, animated: Grisholt, Mother Mycelia, the Bone Engine, Venn, the Sovereign, Mag Ratchet, Abbess Hild, the Auctioneer and the Herald" width="690"></p>
 
@@ -151,6 +152,8 @@ Twenty-five story bosses, across five books, guard the way down, and every side 
 <summary><b>The keepers of Books II to IV, and Lily</b> (spoilers: who you will face)</summary>
 <p align="center"><img src="media/bosses-books.gif" alt="The fifteen keepers of Books II to IV, animated, from the Herald of Names to King Osric, and Lily the Sweethang in her garden" width="690"></p>
 </details>
+
+Book VI's keepers wait in the desert: the Sundial King, the Last Hour, Grandmother Noon and Sahl the Caravan-Master.
 
 Every pet you buy, hatch or tame has its own sprite, and it changes when the pet evolves.
 
@@ -174,7 +177,7 @@ On a wide screen the story has the room it needs, with the map, your hero card (
 
 ## How it has grown
 
-Every picture in Undervault is drawn in code, and the art has been drawn again more than once. Each look is kept here, so you can see how the game has grown.
+The art has been drawn again more than once, and the latest redraw covered the whole game: every hero, monster, boss and backdrop, in the new pixel-art style you see in the pictures above. Each earlier look is kept here, so you can see how the game has grown.
 
 <table>
 <tr><td width="200" valign="top"><b>3 October 2026</b><br>The first lantern: six classes, fifteen floors, small paper-doll heroes.</td>
@@ -183,8 +186,8 @@ Every picture in Undervault is drawn in code, and the art has been drawn again m
 <td><img src="media/evolution/2026-10-25-twelve-classes/classes.png" alt="The twelve classes as paper dolls in late October" width="640"></td></tr>
 <tr><td valign="top"><b>12 November</b><br>Four books, every class with its own face, and robes, helms and boots on the doll.</td>
 <td><img src="media/evolution/2026-11-12-detailed-dolls/classes.png" alt="The twelve classes as detailed dolls on 12 November, each with its own face" width="640"></td></tr>
-<tr><td valign="top"><b>Now</b><br>Drawn by hand at the monsters' size: the heroes, their weapons and armour, every monster of the story, and the townsfolk at rest with the tools of their trade.</td>
-<td><img src="media/classes.png" alt="The twelve classes drawn by hand, as they are now" width="640"></td></tr>
+<tr><td valign="top"><b>Now</b><br>Redrawn top to bottom in the new pixel-art style: the heroes, their weapons and armour, every monster and boss of the story, and the townsfolk at rest with the tools of their trade.</td>
+<td><img src="media/classes.png" alt="The twelve classes in the new pixel-art style, as they are now" width="640"></td></tr>
 </table>
 
 <details>
@@ -220,7 +223,7 @@ Descend through the **Drowned Cellars**, the **Mycelial Deep**, the **Clockwork 
 
 Then the story goes on. Beneath the Throne, where the histories end, a stair goes down into **the Hunger Below**: the Unlit Stair, the Hall of the Fed where the Order's lost orphans still wait, the Archive of Ash, Arden's Watch, and the Heart of the Hunger itself. What Maren tells you when you set out depends on how you ended Book I.
 
-Then a ship comes. **Book III: Across the Ashen Sea** takes you to **Solenne**, a kingdom whose lanterns burn violet and whose people walk into the sea in their sleep, and down the **Drowned Stair** to the Hunger's second door. In **Book IV: The Lantern War**, the iron king of Kaldmark claims Emberfall and its Lantern by an old charter, and the war goes from the cellars to his frozen throne, and on to a garden at the top of the world where it is always summer. In **Book V: The Quiet Kingdom**, a ship sails west to **Marrowgate**, where nobody speaks above a whisper and something under the cathedral keeps every sound it hears.
+Then a ship comes. **Book III: Across the Ashen Sea** takes you to **Solenne**, a kingdom whose lanterns burn violet and whose people walk into the sea in their sleep, and down the **Drowned Stair** to the Hunger's second door. In **Book IV: The Lantern War**, the iron king of Kaldmark claims Emberfall and its Lantern by an old charter, and the war goes from the cellars to his frozen throne, and on to a garden at the top of the world where it is always summer. In **Book V: The Quiet Kingdom**, a ship sails west to **Marrowgate**, where nobody speaks above a whisper and something under the cathedral keeps every sound it hears. In **Book VI: The Hourglass Desert**, the road runs into the sand: Sahl the Caravan-Master's caravans, Grandmother Noon, the Sundial King who keeps the hours, and the Last Hour, with mounts to ride across the desert.
 
 **[Read the full lore guide →](LORE.md)** (the spoilers are folded away)
 
@@ -229,9 +232,9 @@ Then a ship comes. **Book III: Across the Ashen Sea** takes you to **Solenne**, 
 <details>
 <summary><b>Dungeons</b></summary>
 
-- 80 big floors across 20 acts in four books, each act with its own hand-written rooms, monsters, story encounters and music. Every floor is built from your **seed**: share it, and a friend gets the exact same dungeon.
+- Big floors across six books, every act with its own hand-written rooms, monsters, story encounters and music. Every floor is built from your **seed**: share it, and a friend gets the exact same dungeon.
 - Monsters level up to meet you, and the later acts are a real fight: come under-levelled or under-geared and they will kill you.
-- 20 story bosses, and every side-dungeon boss, fight with **warnings** you can read. Each warning has its own pose and its own answer: a heavy blow to **Defend**, an aimed one to **Dodge**, something it gathers or drinks to **break** with a damaging skill or a stun (finish it and it heals, and its helpers come up). Once it's hurt it has a **feint** that opens like a warning you know but wants a different answer, and once a fight a **signature** move you beat in a quick challenge. Every right answer costs it **Footing**, and with none left it goes down for two rounds. Each book's last keeper fights by more: the Sovereign and the Undertow by lanterns you relight, the Hunger by faces you free, King Osric by strands of stolen warmth you cut.
+- Story bosses, and every side-dungeon boss, fight with **warnings** you can read. Each warning has its own pose and its own answer: a heavy blow to **Defend**, an aimed one to **Dodge**, something it gathers or drinks to **break** with a damaging skill or a stun (finish it and it heals, and its helpers come up). Once it's hurt it has a **feint** that opens like a warning you know but wants a different answer, and once a fight a **signature** move you beat in a quick challenge. Every right answer costs it **Footing**, and with none left it goes down for two rounds. Each book's last keeper fights by more: the Sovereign and the Undertow by lanterns you relight, the Hunger by faces you free, King Osric by strands of stolen warmth you cut.
 - Random **champions**: named mini-bosses that turn up on deeper floors. They fight like small bosses, with their own warnings, a feint and Footing, hit hard and last long, and always drop something good.
 - 11 side dungeons that open as the story goes on and grow deeper every time you clear them: the **Smugglers' Warren**, the **Rime Vaults**, the **Moth Market**, the **Sunken Orchard**, the **Bellfounder's Undercroft**, the **Ink Wells**, the **Nursery of Small Beds**, the **Unwritten Stacks**, the **Watch-Wall**, and in Solenne the **Glass Catacombs** and the **Salt Mines**. Each has its own boss, a unique item and a pet egg, some have their own shape of floor (caves, mazes, towers, long galleries), and you can replay them.
 - **Difficulty tiers**: run any side dungeon at **Normal, Veteran, Heroic or Nightmare**. Each tier opens when you clear the one before, is much harder, and pays much better, up to a legendary for a first Nightmare clear.
@@ -241,6 +244,7 @@ Then a ship comes. **Book III: Across the Ashen Sea** takes you to **Solenne**, 
 - **The crossing** (Book III): a voyage across the Ashen Sea or a long walk by the North Road, each leg a dungeon with a charted lane through it. Stay on it and you mostly live; leave it for storms, fog, pirates, bandits, far tougher monsters, wrecks, caches and shortcuts. Supplies run down with every step, and a rift can drag you into **the Underside**.
 - **Solenne**, a second city across the sea, with its own Queen, smiths, inn and gate home, and below it **the Drowned Stair**: five more acts, floors 41 to 60, down to the Hunger's second door.
 - **The Lantern War** (Book IV): floors 61 to 80 are battlefields, from the sappers' tunnels under Emberfall to the iron king's fortress. You march with a squad that fights beside you, Sister Hollis patches you up at every floor's stairs, and every floor has objectives to take: hold the line, break a siege engine, free the captives, take the banner.
+- **The Hourglass Desert** (Book VI): a book of sand and sundials, crossed on mounts. Sahl the Caravan-Master runs the caravans, Grandmother Noon keeps the road's hours, and the Sundial King and the Last Hour wait at the end of it.
 - **Winston the Wanderer**: a boy of about seven who is three hundred years old, in a coat of a hundred patches. He turns up in quiet rooms with a title that tells you what he is about to do: a tale, a trade, a gift, an errand, a wager, a wrong door, a piece of his own story, or, very rarely, a legendary that exists nowhere else.
 - **Emberfall** has fourteen places, the North Gate and the Harbour Light among them, and a cemetery, a fortune teller, a jeweler, an alchemist, the watch captain's contracts and the old docks, besides the forge, the Temple, the menagerie and the inn.
 
@@ -315,7 +319,7 @@ Every dungeon is built from its seed, so a friend on the same seed gets the same
 
 ### Raids
 
-Seven raids, each a short dungeon with a mega boss and a long story of its own (the first is **The Last Hum**, the free Book I raid: the Untold Swarm in the Mycelial Deep, open from level 22 once Book I is finished — the first clear earns *Amory's Last Whisper* and the title *Who Answered the Hum*; the hardest is **Lily's Everlasting Summer**, which opens once you have faced Lily in Book IV; Book V adds **the Hundred Hushed** and **the Boy Who Stayed**), for a party of 2 to 4 friends playing at the same time (built for four). One of you forms a party from the Expeditions screen and shares its five-letter code; when everyone is in, the leader starts. The boss's health is shared by the whole party, but its blows land on each of you, so a smaller party takes a beating. Defend against its cataclysms, deal with its helpers, and finish it before it loses patience. Everyone who hurt it gets their own loot, and clearing a raid earns a title. No one free? **Raid with ghosts**: Old Mott wakes the ghosts of your line, your own fallen Hardcore heroes first, then old keepers from the cemetery, to fill the empty seats. They strike beside you, a healer among them, and work offline too. On a wide screen a raid fight opens in a **battle window**: your party facing the boss in the old turn-based way, every skill of every class with its own animation, damage numbers floating up, and each raid fought in front of its own backdrop, painted from its lore.
+Eight raids, each a short dungeon with a mega boss and a long story of its own (the first is **The Last Hum**, the free Book I raid: the Untold Swarm in the Mycelial Deep, open from level 22 once Book I is finished — the first clear earns *Amory's Last Whisper* and the title *Who Answered the Hum*; **Lily's Everlasting Summer** opens once you have faced Lily in Book IV; Book V adds **the Hundred Hushed** and **the Boy Who Stayed**; and Book VI adds the **Brass Colossus**, the hardest raid there is), for a party of 2 to 4 friends playing at the same time (built for four). One of you forms a party from the Expeditions screen and shares its five-letter code; when everyone is in, the leader starts. The boss's health is shared by the whole party, but its blows land on each of you, so a smaller party takes a beating. Defend against its cataclysms, deal with its helpers, and finish it before it loses patience. Everyone who hurt it gets their own loot, and clearing a raid earns a title. No one free? **Raid with ghosts**: Old Mott wakes the ghosts of your line, your own fallen Hardcore heroes first, then old keepers from the cemetery, to fill the empty seats. They strike beside you, a healer among them, and work offline too. On a wide screen a raid fight opens in a **battle window**: your party facing the boss in the old turn-based way, every skill of every class with its own animation, damage numbers floating up, and each raid fought in front of its own backdrop, painted from its lore.
 
 ## The Abyss and the leaderboard
 
