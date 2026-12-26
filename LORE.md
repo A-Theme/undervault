@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/media/banner.gif" alt="Lanterns of the Undervault" width="720">
+<img src="media/readme-banner.png" alt="Lanterns of the Undervault: Emberfall at night, with the Last Lantern burning blue in its tower" width="720">
 
 # The Lore of the Undervault
 
