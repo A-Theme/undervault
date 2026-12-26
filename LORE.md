@@ -40,6 +40,15 @@ Sister Maren, the last of the Order, sent for anyone who can hold a weapon. You 
 - **The Undervault Gate**: a circle of black iron, warm to the touch. Old claw marks score the inside of the grate, *"every one of them made from below."*
 
 *Look around and the town tells you more.* Nobody scrapes the wax off the Temple walls: *"every candle is somebody, and you do not scrape somebody off a wall."* The chalk on the fountain is scrubbed off and comes back by morning, *"every time, in the same square hand."* Pell does not look down through the grate any more; he says it looks back. And at the keepers' memorial, when you light a candle and say the names you know, the wind drops. *"It always does,"* Mott says, and he has never once known why.
+
+### Why Old Mott tells the story
+
+In Emberfall the one who digs the graves is also the one who tells the story. It has always gone that way. The Order kept it all in books, and the books are down in the Shattered Library now, with the thing that eats them. Mott's gran never wrote a word. She told it, out loud, to everyone who went down the Gate.
+
+Mott found out why. There is a stone by the cemetery wall with nothing on it. He cut a name there himself, one evening, and had the blister on his thumb to show for it. In the morning the stone was bare, and he could not say whose it was. He must have known them. He does not dig for strangers.
+
+So he cuts the names deep, he says every one of them out loud before he goes in at night, and he tells the story to anybody who will stand still for it. Light can be eaten, and so can a name, and so can a book. *"It can't eat a thing once it's got about."* If you are hearing it from him, that is you doing your part.
+
 ### The Order's bees
 
 The Order's lanterns burned oil, but every candle it lit was once its own beeswax: the candles along the Temple's walls, left by the families of keepers lost below, the ones on its altar, all of them. The bees that made it lived below the city, in the warm gardens of what is now the Mycelial Deep. Tending them was holy work. The Order's beekeepers went veiled, sang to the hives, and *told the bees everything*: every birth and every death, every oath sworn, every keeper who went down and did not come up. You have to, or the bees leave. The last of them, **Brother Amory**, would not leave his hives when the Deep went wrong. Nobody in Emberfall has seen a lantern bee since. Some delvers swear that somewhere down there a wall still hums.
@@ -80,7 +89,7 @@ Pell can take you down three older, stranger tunnels once the right Wardstone bu
 Some of the descent's walls are newer than the rest, or hollow, or hum. Behind four of them, people of the Order are still at the work they were doing when the dark came:
 
 - **The Lamplighters' Walk** (the Drowned Cellars): **Hobb** lit the cistern lamps for forty years, and the night the water came up black he went on lighting them. *He has walked the round every night for thirty years since.*
-- **The Runners' Niche** (the Mycelial Deep): **Sorrel**, nine years old and the fastest runner of the lantern relay that carried a flame down to Sister Ilse, was halfway down the night the relay stopped. *She kept the flame lit.*
+- **The Runners' Niche** (the Mycelial Deep): **Sorrel**, nine years old and the fastest runner of the lantern relay that carried a flame down to Sister Ilse, was halfway down the night the relay stopped, thirty years ago. She is nine still: the garden keeps what it is fond of. *She kept the flame lit.*
 - **The Reliquary Door** (the Clockwork Ossuary): **Odile**, Locksmith to the Order, made every lock it owned and then put herself into the best of them. *In three hundred years nobody has picked her.*
 - **The Runners' Stair** (the Shattered Library): **Wren**, the fastest page who ever carried an oath down the Library, raced the stair while the Library grew. *She never reached the bottom bell.*
 
@@ -117,6 +126,13 @@ Below the Ember Throne, where the histories end, a stair goes on. No one built i
 
 Tobble wants the collar of a dog that followed a child down the Gate; Wenna, her husband's face; Brakka, a glimpse of the shield her great-grandmother forged for Arden Vale.
 
+Two people sell on the stair itself, on the first landing of the floors they keep:
+
+| Who | |
+|---|---|
+| **Fenna Marrable** | The Temple's clerk of lost property (floors 21, 25, 29, 33, 37). The Hunger eats a name first, so she writes it on the tag before she does anything else. The first thing she ever tagged was one grey shoe. The other had been kept polished under a bed in the Hall of the Fed. |
+| **Old Snuff** | Once the Temple's candle-boy (floors 23, 27, 31, 35, 39). He pours the stubs of the given children's candles into new ones, so that they burn twice. A candle-end from Arden's Watch would not melt: it was not wax, it was a day. |
+
 Behind two walls below the Throne: in the Hall of the Fed, **Dorrit**, one of the given children, reads her painted cards for the others every night, and every card means *somebody comes*; in the Archive of Ash, **Orla Quire**, the Order's disputant, who won the argument to feed the seal, waits at her lectern with only the first half of every saying she ever won with, *for somebody to disagree with her*.
 
 ## The rest of Emberfall
@@ -128,7 +144,7 @@ Behind two walls below the Throne: in the Hall of the Fed, **Dorrit**, one of th
 | **The Jewelers' Arcade** | **Ottilie** | Rings, amulets, lockets, and polish for a charm gone dull. |
 | **Market Street** | **Ysolde** | An alchemist arguing with a cauldron. *"I'm not your mother."* |
 | **The Watchtower** | **Watch-Captain Hale** | Reads every notice twice and pays for hard work done well. |
-| **The Old Docks** | **the ferryman** | No ships since the Lantern went blue. The sea-lanes to the far kingdoms went dark the same night. |
+| **The Old Docks** | **the ferryman** | No ships these three years. The sea-lanes to the far kingdoms went dark all in one night. |
 
 ## Book III: Across the Ashen Sea
 
@@ -142,7 +158,7 @@ After the Hunger, a ship comes to Emberfall, the first in years: the **Dawnwake*
 | **Magister Oriel Quell** | Of Solenne's Glass College, with a gate of brass and green glass at the Harbour Light. The chance it puts you somewhere else is *"very small. Smallish."* |
 | **Archivist Sabine Quell** | Oriel's sister, at the Glass College, with none of her patience. |
 | **Odo Fairweather** | Master of Hammerhall, where the smiths sing in teams of six. |
-| **Old Wick** | Last guild-master of Solenne's lamplighters. *"It's not the lamps, delver. It's what they're burning."* |
+| **Old Wick** | The last of Solenne's lamplighters. *"It's not the lamps, delver. It's what they're burning."* |
 | **Bettany** | Keeps the Salt Lamp, the only lantern in Solenne still burning gold. She talks to it. |
 
 **The crossing.** By sea: the Ember Coast, the Ashen Sea, the Drowned Reach and the Glass Shoals, where the **Lamplit Widow** dangles a lantern like the ones from home. On foot: the North Road, the Greywold, the Teeth, the Hollow Marches and the Sunward Road, where the **Antlered King** keeps the road, and takes everything as his toll.
@@ -153,6 +169,19 @@ After the Hunger, a ship comes to Emberfall, the first in years: the **Dawnwake*
 
 **Solenne, looking around.** The violet flames in the fountain's hundred brass lanterns all lean the same way, as if a wind blew that nobody can feel; a boy dares to hold his hand over one and takes it back fast. *Cold.* At the Landward Gate the warden turns the pages of the list of the missing face by face, and the sea comes up the Drowned Stair to the twentieth step and stops there, *"politely, like a guest at a door."*
 
+**Marrowgate, looking around.** The councillors in the Hall of Hands vote with their hands and argue with them too; folded arms are shouting. The White Lamps make no sound at all, not even the snip of the keeper's blade. Every mould in Odalys's foundry is a bell nobody has been allowed to cast. At the Inn of the Closed Mouth the rumours go round on slates (SOMEBODY'S GOAT IS LOOSE AGAIN), and a man who laughs out loud is handed one that says IT HAPPENS. Children race up the Hundred Steps in perfect silence. The Whispering Stair brings back every word ever said aloud in the city. Arriving: grey cliffs, a city cut down into them, a white lamp on every terrace, and the loudest thing in the harbour is the rope creaking as Varo ties up.
+
+**Rimal and Bab as-Sa'a (Book VI).** Rimal is a desert kingdom with no floors: one great map of sand, glass, dry riverbeds and buried halls, walked from waypoint to waypoint (101 to 120) out of its town, Bab as-Sa'a. Forty years ago the great hourglass in the Hour Square stopped, and ever since the people of Rimal have given their hours away to the Door so that something would not end. **Amal, the Hour-Clerk** keeps the ledger under the great glass. Water has to be carried; a hero who runs dry is Parched. The day turns as you walk: most afternoons a sandstorm comes through and hides every way you have not walked, and from nine at night to five in the morning things come out of the dark to a traveller's light (the lantern moth, the dune-singer, the drowned herder, the midnight guest).
+
+**Its people.** Teodora Brisk walks south with Kaldmark's charts and waits at the first waypoint of each region. **Wadha Sabil, the Water-Carrier** has counted every day of the forty years. **Hafsa, the Pilgrim with the Empty Glass**, **Yusra, the Last Shift-Boss** of the Hour Mines, **Leila, the Bride of the Afternoon City**, the **Tea-Seller**, and **Old Tahir, the Clock-Mender** live by the stopped hours; **Salma** the water-seller, **Zaid** the boat-builder, **Rania** the musician, **Bashir** the miner off shift and **Yasmin, Who Walked Back** wait at waypoints with errands of their own. **Mansur, of the Wandering Caravan** crosses the open country from water to water, trading water, gear and torn charts that point at buried chests; the waypoint stones are chalked with where it was last seen.
+
+**The sand-glasses.** Book VI's collectible: fifteen sand-glasses, each holding one hour somebody in Rimal gave away, always gentler than its giver feared. Found in order, they lead back to the first hour of all, given by a sundial-keeper on a hill who saw his own shadow getting shorter and was afraid of dying. With all fifteen, the third ending (the Sundown Oath) can be sworn.
+
+**Two side challenges, in place of side dungeons.** The **Cartographer's Run**, in Cartographer Zahra Qadim's Map-House on the Glass Flats, and the **Tag-Team Trial**, in Ringmistress Nadira Qorvan's ring in the Afternoon City, where the Hour Twins Tarek and Idris fight as a pair and tag each other in and out.
+
+**Winston in Rimal.** He stopped growing the day he walked out of the Hunger, and in Rimal, where time is eaten, he is afraid for the first time (*The Scratched Name*). His errand there is *A Dropped Hour*.
+
+**The raid: The Hours Nobody Wanted,** for a party of four once Book VI is finished. Every bad hour Rimal ever sold for a copper at the stall in the Hour Square and gave to the Door (toothaches, quarrels, fevers, nights awake). When the Door ended nobody would take them back, so they heaped up in the Underglass and woke, looking for an owner. Before the heap stand the Long Wait and the Night of Rain.
 
 ## Twelve who answered
 
@@ -183,6 +212,8 @@ After the second door, a rider comes down the North Road under a banner of cold 
 | **Pell** | Raises a militia of bakers and smiths and holds the barricade at the Gate with a pike he does not know how to hold. |
 | **Sister Hollis** | Keeps a field hospital at the front and treats both sides in the order they come in. |
 | **Pip Kettle** | A Kaldmark soldier of seventeen who stops fighting in Emberfall's streets because it is warm. |
+| **Quartermaster Hanne Dross** | Thirty years on the books of the grain dock, now the stores at the front (first landing of floors 61, 65, 69, 73, 77). Kaldmark took 214 of her blankets for its wounded and signed for them, so she wrote it down as a loan. |
+| **Egil Varn** | A sutler who has followed Kaldmark's army through four wars (first landing of floors 63, 67, 71, 75, 79). He feeds both sides from one pot, and burned the black book of what they owed him. |
 | **Queen Aurelie** and **Captain Varo** | Solenne remembers who came when it called. |
 
 | Act | | Its keeper |
@@ -231,6 +262,18 @@ Some walls give themselves away to the right hero: newer stonework, a seam, a da
 Some things below Emberfall are too big for one lantern: **the Choir Below**, every keeper the water ever took, singing with one voice; **the Founders' Colossus**, the Order's first machine; and, under the Abyss, **the Maw** of the Hunger itself. They take a party of friends.
 
 Past the soft galleries of the Mycelial Deep, in the warm dark where Brother Amory sealed his hives in their own wax, is **the Last Hum**. Every unfinished piece of news the city never whispered into the comb has found a body there: **the Untold Swarm**, which does not hate you and only wants to be told. Two things stand on the way to it. In the Gallery of Unfinished News, **the Hum Without a Mouth** has listened to the hive for thirty years; it knows every voice in Emberfall and has none of its own, so it takes yours. In the Warm Comb Hall, **the Skep-Bearer**, a thrall in a coat of honeycomb, walks in circles under a beekeeper's yoke hung with living skeps, carrying the hive so that it can never be dropped. When both have fallen, the Swarm comes out of its comb to ask who you are, who went down and did not come up, and how the hymn ends, and only the truth hurts it. Where the Hum came apart there is a cell of comb sealed over a moment of quiet (**the Quiet Between**); where the yoke lay, the worn pin that held it on (**the Yoke-Pin of the Skep-Bearer**).
+
+Under the cisterns, **the Drowned Choir** waits behind two of the oldest things the water kept. In the Cistern Hall stands **Warden Corwen, the Eleventh**, the last Warden before Grisholt, who taught him the Warden's first rule: *somebody has to drink it, and it had better be you.* He still holds out the Order's iron cistern cup, brimming with black water, and asks who drinks. In the cut stone beyond him work **the Cutters**, the twelve diggers who hollowed the cisterns out of the rock before there were Wardens, chained together at the ankle so nobody could be lost in the dark; they drowned that way the night the river came back in, and **the Cutters' Chain** still takes one of you at a time. Only when both have fallen does **the Choir Below** stand up out of the water: a body built of bodies, every keeper the water ever took, singing one long note. Without Grisholt it wants a keeper, and it will drown Emberfall to find one. At the very end it holds out one last cup with the whole flood in it. Grisholt drank alone. *Nobody drinks alone.* When the last voice stops it is a child's, humming the hymn; Old Mott turns the earth in front of the eleventh Warden's empty grave and sets a candle on it.
+
+In the Order's first forge, under the hill, **the Founders' Colossus** kneels at prayer with its lights dimmed while its keepers work on without it. In the counting-house **the Ledger-Clerk**, a brass clerk as tall as a door, still writes its orders and keeps its List: *objections will be noted.* In two rooms joined by one flue, **the Bellows Twins**, Draw and Blow, still work the forge's bellows, one breathing in and one breathing out, and while either works the other's fire comes back. Only when all three have fallen does the Colossus stand up from prayer, as big as a chapel, and check its list against you: *ORDER RECEIVED. DESTROY THE UNWORTHY.* It falls only when it kneels again, and the party climbs into the cathedral in its chest and sets the eighth name back on the altar, letter by letter: **CAIUS**, the founder who asked his brother not to let them feed it. Brakka went down afterwards with the oldest chisel in her smithy to put the name back, and found it there already.
+
+At the bottom of the Abyss the walls stop being walls and start being throat, and **the Hunger's Maw** lies shut there, dreaming that it is hungry, while two things keep the dark for it. On the last ledge before the dark waits **the Last Herald**, the last of the teeth you killed on every fifth floor: a hooded robe as tall as a door, wearing the faces of every keeper the seal ever swallowed, and hungry for the light you carry. *You brought light. How kind.* Below it the throat itself has come loose from the mouth it belongs to and learned to hunt on its own: **the Gullet**, a ring of jaw as wide as a gate, teeth all the way down and no eyes at all, swallowing in time with whatever it hears breathing; the party holds its jaw open from outside while the one inside breaks its teeth. The party carries one light between them, and everything down there eats it. When both keepers have fallen the Maw opens, a mouth the size of the sky: *LIGHT. ALL OF IT.* Far down its throat something with no shape opens an eye, and whoever moves is seen. At the end it only looks at the lanterns in their hands, and it closes only when every lantern is lowered together, slowly, like an eye that is tired of looking. On the Lamplighters' Row Old Wick's stair lamps had been going out every night for a year, not blown out but eaten; the night after, they burn until morning.
+
+Under the crypt of the Silent Cathedral in Marrowgate, a hundred singers who went down a century ago to sing closer to the door are still singing, without a sound: **the Hundred Hushed**. Nobody ever went to fetch them, and when the fourth door was shut nobody told them. Two keep the hymn going. **The First Soprano** was the first to go down and the best voice the cathedral ever had; she is still sixteen, and when she raises her hand a hundred mouths close. In the round chapel at the bottom **the Chorister Who Counts** keeps time with a lit candle for a baton, and has never once lost the beat. When both have fallen the hundred turn round, and after a whole fight of silence they ask for the opposite: everyone, out loud, together. *Is it over? Can we go home?* Sefa, who speaks with her hands, is the one who asks you to go down and tell them.
+
+Under the Chamber of the First Hello, in the Room of Shelves, sits **the Boy Who Stayed**: the small boy the door kept three hundred years ago along with his hello, with Winston's face and no name of his own. Two things now keep his room. **The Kept Goodbye** is every goodbye ever said at the west gate, in a coat as long as the hellos, and it whispers to one of you at a time. **The Sorting Floor** is the floor where he sorted the city's beads into rows, risen up with his little broom for a hand, and it sorts you too. When both have fallen he looks up and asks what he asked at the gate: *Hello. Is this Marrowgate? I am looking for somewhere to stay.* Each of you holds one word of the answer, and you must give it to him together. The Hand-Regent Isaura, who has no voice, is the one who sends you down to answer him.
+
+At the top of the last warm mountain, south of anywhere on the map, **Lily's Everlasting Summer** has grown back, and this time she does not tend it alone. At the gate stands **the Farmer in the Roses**, the turnip farmer from the Sunward Hills who gave a shivering stranger his coat in July; she kept the coat, and when he was old she kept him too, planted in the roses so he would stay. On the lawn dances **A Summer Sold**, the wedding summer Tam sold to the Auctioneer to pay the Guttered Candle's debts; the Auctioneer kept the memory of it in a bottle, and sold the summer itself on to Lily. Wenna would like it to stop being lonely. When a hero falls in the regular garden, Lily lifts them out of the bed herself and carries them to the gate: *Not you, sugar. Not yet.* But every year in which nobody stops her, the garden pulls in more of the world's summers and grows, and in full bloom, **Lily, Hardcore**, it has grown past anything she can hold back. Under it beats **the Briar Heart**, the root of the garden, which does not know how to stop. There the roots reach a fallen hero before she does, and she does not pull them out: they are planted for good, and a rose with a label in her careful hand stands where they fell. *Now you'll always be warm.*
 
 ## A short bestiary
 
@@ -324,7 +367,7 @@ Every oath the Order swore was written in the Shattered Library, and someone has
 
 - **What the archivist knew.** The seal was never a prison. It is a mouth. Every keeper fed to it was a Vale by blood or by adoption, and Maren adopts a great many orphans. Venn unwrote the Order's oaths so that no one else would have to die for it.
 - **What comes next.** Four stones burn. Maren is waiting, and she knows what you know now. Below the Library lies the Ember Throne, and the king the Order chained there three hundred years ago. The last Wardstone takes a Vale.
-- **Reporting to Sister Maren.** Maren is sitting on the Temple steps when you find her. "Venn told you." It is not a question. "Yes. The last stone takes a Vale. I have sent thirty years of orphans down that Gate. Not one of them came back up. And I told myself the light was worth it. You can still walk away. I would not blame you." "But if you go down, go knowing I am sorry. I have been sorry every day."
+- **Reporting to Sister Maren.** Maren is sitting on the Temple steps when you find her. "Venn told you." It is not a question. "Yes. The last stone takes a Vale. I have sent thirty years of orphans down that Gate, and I never went down to see what became of them. And I told myself the light was worth it. You can still walk away. I would not blame you." "But if you go down, go knowing I am sorry. I have been sorry every day."
 
 </details>
 
@@ -406,12 +449,12 @@ The histories say Arden Vale founded the Lantern Order. They are wrong. Arden we
 <details>
 <summary><b>Chapter X: The Hunger Below</b> · The Heart of the Hunger, floors 37-40</summary>
 
-At the bottom there is no bottom: only the Hunger, wearing everything it has ever taken. It has no name, because names are a kind of light. The fifteen scrolls of the deep hold a way to end this that nobody has ever tried.
+At the bottom there is no bottom: only the Hunger, wearing everything it has ever taken. It has no name, because names are a kind of light. The fifteen memory embers hold a way to end this that nobody has ever tried.
 
 **Its keeper: The Hunger Below.**
 
 - **The Hunger Below.** It is not dead. Things like this do not die. But for the first time it is waiting to see what someone will do. It was not always hungry. Once, before the world, it was only empty, and emptiness can be filled.
-- **The choice.** Give it a name, if you carry all fifteen scrolls of the deep: names are a kind of light, and a thing with a name can be full. Or set Arden's light in its door, close it from outside, and keep the watch, so that no one need be fed.
+- **The choice.** Give it a name, if you carry all fifteen memory embers: names are a kind of light, and a thing with a name can be full. Or set Arden's light in its door, close it from outside, and keep the watch, so that no one need be fed.
 
 </details>
 
@@ -484,19 +527,19 @@ Below the court the sea turns into a current, and the current pulls everything t
 
 - **The keeper lets go.** Queen Ysmay held the Undertow back with her own light for three years, so it would not take the city. When she let go, she told you what she had learned: it was never the lamps. It was the door.
 - **What comes next.** Take her lantern to Aurelie. Then go down the current, faster now, toward a door you can feel from here: open, and thirsty.
-- **Reporting to Queen Aurelie.** "It was never the lamps," Queen Aurelie says. "It was the door." She puts her mother's lantern back in your hands and folds your fingers round it. "She held it shut with this for three years. Take it down, and do whatever the scrolls tell you. Only do not stay down there with it."
+- **Reporting to Queen Aurelie.** "It was never the lamps," Queen Aurelie says. "It was the door." She puts her mother's lantern back in your hands and folds your fingers round it. "She held it shut with this for three years. Take it down, and do whatever the shells tell you. Only do not stay down there with it."
 
 </details>
 
 <details>
 <summary><b>Chapter XVI: The Second Door</b> · The Second Door, floors 57-60</summary>
 
-The Hunger had more than one door. Under Emberfall the door was shut from inside. Under Solenne it was opened from outside, nine hundred years ago, and it has stood open ever since. Everything the sea takes goes through it. The fifteen scrolls of the drowned hold a way to turn the tide.
+The Hunger had more than one door. Under Emberfall the door was shut from inside. Under Solenne it was opened from outside, nine hundred years ago, and it has stood open ever since. Everything the sea takes goes through it. The fifteen echo shells hold a way to turn the tide.
 
 **Its keeper: The Undertow, the Second Mouth.**
 
 - **The second mouth.** The Undertow is the Hunger's cousin: not hungry but thirsty, drinking everything the tide has ever taken through a door a king opened nine hundred years ago. It is not dead. The drowned lanterns are watching to see what you will do.
-- **The choice.** Close the second door with Ysmay's lantern and keep the watch, as Arden did. Or, with all fifteen scrolls of the drowned, turn the tide: give back what it holds, every drowned light, and let it be only a tide again.
+- **The choice.** Close the second door with Ysmay's lantern and keep the watch, as Arden did. Or, with all fifteen echo shells, turn the tide: give back what it holds, every drowned light, and let it be only a tide again.
 
 </details>
 
@@ -579,7 +622,7 @@ At the top of Kaldmark's last mountain sits Hollowcrown, and on its iron throne 
 **Its keeper: King Osric of Kaldmark, the Iron Claimant.**
 
 - **What the king knew.** Osric opened the third door to get warm, and the cold behind it has asked for more ever since. He fed it his kingdom's hearths, and then wanted Emberfall's Lantern, because he could not think of anything else. He never read the third oath. His family folded it under for three hundred years.
-- **The choice.** Take his iron crown and end the war by conquest. Go down alone with Emberfall's light and shut his door from outside. Or, with all fifteen war scrolls, take him with you and share the light.
+- **The choice.** Take his iron crown and end the war by conquest. Go down alone with Emberfall's light and shut his door from outside. Or, with all fifteen iron dispatches, take him with you and share the light.
 
 </details>
 
@@ -607,6 +650,173 @@ You faced Lily the Sweethang in her garden at the top of the world, and she let 
 </details>
 
 *Arden's chart shows seven doors. Three are shut now. One of the four that are not is in the sky, and something fell out of it once. Lily's garden is already growing back, and she is waiting for you, and your friends. And a ship has come in from the west, and nobody aboard will say a word.*
+
+### Book V: The Quiet Kingdom
+
+<details>
+<summary><b>The Silent Ship</b></summary>
+
+An envoy has come to Emberfall from Marrowgate, a city in the west where nobody speaks above a whisper, with a boy who reads her hands aloud. Under Marrowgate there is a door, and it is listening, and it is getting louder.
+
+</details>
+
+<details>
+<summary><b>Chapter XXIII: The Silent Ship</b> · The Whispering Docks, floors 81-84</summary>
+
+Every word spoken in Marrowgate runs downhill to its harbour, and the door is right underneath. Someone keeps the docks silent with a lantern of white fire.
+
+**Its keeper: Mother Quiet, the Dockwarden.**
+
+- **What Mother Quiet knew.** The door does not take voices by force. People give them, to keep everyone else safe. She gave hers for the ships, and never once said it was too much.
+- **The bell under the sea.** The only bell in Marrowgate that still rings out loud is the drowned tower on the Shoal of Bells. The door cannot hear through water.
+- **Reporting to Hand-Regent Isaura.** Isaura signs for a long time. Brann reads it in a whisper, then stops, and reads the last part again. "She says the Street of Lost Names is next, where the door took names instead of voices. She says that is where my mother lived." He swallows. "She says I can come as far as the corner."
+
+</details>
+
+<details>
+<summary><b>Chapter XXIV: The Street of Lost Names</b> · The Street of Lost Names, floors 85-88</summary>
+
+Behind the harbour climbs the Street of Lost Names, where the door took names instead of voices: off the doors, off the stones, out of people's mouths. Brann's mother lived there. That is how he lost his.
+
+**Its keeper: The Unspoken.**
+
+- **What the Unspoken was.** Everything the Street of Lost Names meant to say and did not, gathered into a tall shape in a grey coat. Most of it was kind.
+- **A line in the Registry.** Under Brann's rubbed-out name, in his mother's hand: HE IS CALLED SOMETHING. I WILL REMEMBER IT FOR HIM.
+- **Reporting to Hand-Regent Isaura.** Brann holds his scrap of paper very carefully while he reads her hands. "She says the bells are next. A hundred years ago the city buried every bell it had in the quarry, because the door rang back. She says the Great Bell is still ringing down there, without a sound." He looks up. "She says go quietly. I think that one's a joke."
+
+</details>
+
+<details>
+<summary><b>Chapter XXV: The Buried Bells</b> · The Bell-Quarry, floors 89-92</summary>
+
+A hundred years ago Marrowgate buried every bell it owned in a quarry above the city, because every time a bell rang, the door rang back. The Great Bell is down there, ringing without a sound.
+
+**Its keeper: Old Tongue, the Great Bell.**
+
+- **Why the bells were buried.** The door loved them. Every time a bell rang it rang back, louder, until roofs came down. So the city cut out their tongues and buried them.
+- **A promise.** You promised a girl of eight that the bells of Marrowgate will ring again one day, out loud, and hers first. She has a very good memory.
+- **Reporting to Hand-Regent Isaura.** Isaura signs slowly, so Brann can keep up, and halfway through he stops reading aloud. She waits. "The cathedral," he whispers at last. "The choir that sings without a sound, so the door listens to them and not to the city. She says my mother is one of them. She says I should come."
+
+</details>
+
+<details>
+<summary><b>Chapter XXVI: The Silent Choir</b> · The Silent Cathedral, floors 93-96</summary>
+
+For a hundred years a choir has sung without a sound in Marrowgate's cathedral, so that the door would listen to them and not to the city. Brann's mother is one of the singers.
+
+**Its keeper: Cantor Amsel, the Last Voice.**
+
+- **What Amsel kept.** One voice, his own, for sixty years, in case the door ever needed a last song. He was afraid that if he sang, it would only ever listen to him, and be so lonely.
+- **One more verse.** For one verse, the day you found her, Brann's mother sang his name.
+- **Reporting to Hand-Regent Isaura.** Brann does not read this one aloud. He is holding his mother's hand. So Isaura signs it to you herself, slowly, until you understand it without him: under the cathedral, and the door, and a sign like an ear, and then one you have not seen before. Brann's mother leans over. "Lonely," she whispers.
+
+</details>
+
+<details>
+<summary><b>Chapter XXVII: The Fourth Door</b> · The Fourth Door, floors 97-100</summary>
+
+Under the cathedral is the fourth door: an ear cut into the root of the world. Everything it ever heard, it kept. Isaura thinks it is not angry. She thinks it is only lonely.
+
+**Its keeper: The Listener, the Fourth Mouth.**
+
+- **What it was.** Not hungry, not thirsty, not cold. Lonely: the loneliest thing in the world. Everything it took, it took because nobody had ever spoken to it.
+- **What Arden left.** I CAN ONLY WATCH ONE. I AM SORRY. And under it: IT IS ONLY LONELY. SOMEBODY TALK TO IT.
+
+</details>
+
+<details>
+<summary><b>How Book V can end</b></summary>
+
+- You gave the fourth door every voice in Marrowgate, for good, and it closed. The city is quiet, and safe.
+- You rang the Great Bell into the fourth door, and the Listener never heard again. Marrowgate speaks; behind the door, something screams.
+- You talked to the fourth door, and then the whole city did, and it gave back everything it kept, and closed gently, like someone settling in to listen.
+
+</details>
+
+
+### Book VI: The Hourglass Desert
+
+<details>
+<summary><b>The Southern Crossing</b></summary>
+
+Kaldmark's scouts have found caravans in the southern desert arriving before they set out. Osric has come south himself to say so, and Teodora Brisk has mapped a crossing to Rimal, where a town is built round an hourglass that has not turned in forty years.
+
+</details>
+
+<details>
+<summary><b>Chapter XXVIII: The Backward Caravans</b> · The Backward Caravans, waypoints 101-104</summary>
+
+South of the town the Hour Road crosses the Glass Flats and the Dune Sea to a sandstorm that stands still from the ground to the top of the sky. The caravans out there walk home backward, and someone at their head keeps the storm standing.
+
+**Its keeper: Sahl, the Caravan-Master.**
+
+- **What Sahl asked for.** One more hour, to get his caravan home through the storm. The door gave him every hour there is, on one condition: that they never arrive.
+- **What the door is afraid of.** Arriving. Stopping. Ending. Sahl was only the first person in Rimal to be afraid of it on its behalf.
+- **Reporting to Amal, the Hour-Clerk.** "The wall is down, then," they say, without looking up from the watch. "South of it the wadi starts, a river of dust a mile wide. At four o'clock the flood comes. It has come at four o'clock every day for forty years."
+
+</details>
+
+<details>
+<summary><b>Chapter XXIX: The Wadi of Four O'Clock</b> · The Wadi of Four O'Clock, waypoints 105-108</summary>
+
+The wadi runs south, cracked into plates, and every crack runs downhill. At four o'clock the sky at the top of it goes brown. It has gone brown at four o'clock every day for forty years.
+
+**Its keeper: Borb, the Mudrunner.**
+
+- **What Borb was running from.** Stopping. He thought if he ever sat down, the afternoon would end, and him with it. It ended. He is still here.
+- **What the flood was.** Four o'clock, every day for forty years, the same afternoon coming down the wadi. He ran ahead of it so it would never quite arrive.
+- **Reporting to Amal, the Hour-Clerk.** "He sat down," they say. "And the flood went by." They turn the watch over, and back. "South of the Last Bend the bed goes on. The Afternoon City is that way, where the same hour keeps coming back until someone breaks it."
+
+</details>
+
+<details>
+<summary><b>Chapter XXX: The Afternoon City</b> · The Afternoon City, waypoints 109-112</summary>
+
+South of the Foot of the Flood the bed goes on, wet and steaming. The Afternoon City is that way, they say, where the same hour keeps coming back until someone breaks it.
+
+**Its keeper: Grandmother Noon.**
+
+- **What Grandmother Noon asked for.** One afternoon: the wedding, with everyone there and nobody leaving. Her husband had died in the spring, and tomorrow the bride was going to the coast. The door gave her the afternoon, and kept the tomorrow.
+- **What was in the empty chair.** Nobody. That was the point. She kept the afternoon so that the house would not be empty, and sat beside an empty chair in it for forty years.
+- **Reporting to Amal, the Hour-Clerk.** "Five o'clock," they say, as if trying the words. "In the Afternoon City. Well." They hold the watch to their ear. "Behind her chair there was always a door. It goes down under the salt, to the Hour Mines, where the door's hours are dug. They say a king is buried down there who moves his own sun."
+
+</details>
+
+<details>
+<summary><b>Chapter XXXI: The Hour Mines</b> · The Hour Mines, waypoints 113-116</summary>
+
+Behind the empty chair an iron-bound door stands open on a stair going down, and a cold wind comes up it smelling of salt. The Hour Mines are down there, where the door's stolen hours are dug out like ore, and a king is buried in the salt who moves his own sun.
+
+**Its keeper: The Sundial King.**
+
+- **What the Sundial King bargained.** The salt under his kingdom, where every hour that is given away settles like ore, so long as the door left his people their days. It gave him a sun to light the digging, and the salt closed over him to the chest.
+- **Why the picks never stopped.** He thought that the day they stopped, the door would come up the stair for the hours itself. They stopped. It did not come. It has never once left its door.
+- **Reporting to Amal, the Hour-Clerk.** "The picks have stopped," they say. "You can feel it in the square: the ground has gone quiet." They hold the watch out to you, and the second hand is trembling. "Past the salt seal there is only the door itself. The Hourglass Door. Every hour this kingdom ever gave away went through it. They say it is afraid. I would like to know of what."
+
+</details>
+
+<details>
+<summary><b>Chapter XXXII: The Hourglass Door</b> · The Hourglass Door, waypoints 117-120</summary>
+
+Behind his hall the salt seal has cracked from top to bottom, and a dry wind comes through it smelling of glass. The Hourglass Door is that way: the thing that has eaten Rimal's hours for forty years, and is afraid.
+
+**Its keeper: The Last Hour.**
+
+- **What the Door is afraid of.** Running down. An hourglass is made to run to the end and be finished; the Door saw the finished ones broken and thrown away, and shut its waist, and ate every hour it was given, so that it would stay full forever.
+- **What it never wanted.** The hours. It never once wanted them. It wanted not to end, and it is sitting on its own step now, holding one grain that has not fallen, waiting to see what you will do with the glass.
+- **Reporting to Amal, the Hour-Clerk.** "So it was afraid," they say. "Of ending. Like everyone who ever came to it with an hour in their hands." They close the watch. "The glass is full, and nothing is keeping it now. What is done with it is for whoever stands at the top of those steps. I would not want to choose."
+
+</details>
+
+<details>
+<summary><b>How Book VI can end</b></summary>
+
+- You broke the Hourglass Door, and every hour Rimal ever gave it went home at once. The Door died afraid.
+- You turned the Hourglass Door over, and it let one hour run, and the rest stand ticking in it still.
+- You swore the Door the promise nobody made it, that an ending is not a thing thrown away, and it let the hours go home, a little each evening, and slept.
+
+</details>
+
 
 
 ## More spoilers
@@ -685,7 +895,7 @@ The Hunger keeps what it eats. The orphans the Order fed to the seal are still d
 The Hunger has no name, because names are a kind of light. It was not always hungry: once it was only empty, and emptiness can be filled.
 
 - **The Doorwarden**: you set Arden's light in the door at the Heart and close it from outside. The Hunger sleeps, the watch is kept, and no one need be fed.
-- **The Namegiver** (with all fifteen scrolls of the deep): you give the Hunger a name. A self can be full; for the first time it lets go, and the children go home up the stair like lanterns on a river.
+- **The Namegiver** (with all fifteen memory embers): you give the Hunger a name. A self can be full; for the first time it lets go, and the children go home up the stair like lanterns on a river.
 
 </details>
 

@@ -8,7 +8,7 @@
 # It makes a "Lanterns of the Undervault" app that opens the game full-screen in a browser, with its icon and
 # Steam artwork, and adds it to your Steam library so it starts from Game Mode like any other game. If you have no
 # browser it installs Chromium from Flathub, for your user only. Nothing needs sudo. Run it again to update it;
-# run it with --uninstall to remove it. Your saves live in that browser: Menu > Export save backs a hero up.
+# run it with --uninstall to remove it. Your saves live in that browser: Menu > General > Export save backs a hero up.
 set -euo pipefail
 
 URL="https://playundervault.com/"
@@ -80,5 +80,5 @@ Done. In Game Mode it is in your library under Non-Steam.
  - Controller: if the buttons do nothing in the game, open its controller settings and pick the Gamepad layout.
  - Artwork: on its page, open Properties > Customization (or Manage > Set custom artwork) and pick the images in
    $HOME_DIR/art (capsule.png, wide.png, hero.png, logo.png).
- - Saves live in $BROWSER. In the game, Menu > Export save gives you a short code to back a hero up.
+ - Saves live in $BROWSER. In the game, Menu > General > Export save gives you a short code to back a hero up.
 EOF

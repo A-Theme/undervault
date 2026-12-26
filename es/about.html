@@ -16,9 +16,14 @@ h1{font-size:24px;color:var(--accent);margin:18px 0 4px;letter-spacing:.04em}
 h2{font-size:16px;color:var(--accent);margin:34px 0 8px}
 p,li{margin:0 0 10px}ul{padding-left:20px;margin:0 0 10px}
 a{color:#62d6d6}
-img,video{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;image-rendering:pixelated}
-video{max-width:340px;margin:16px auto}
-[hidden]{display:none!important}
+img,video{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+video{width:100%;aspect-ratio:16/9;background:#05060b;margin:16px auto}video.tall{max-width:400px;aspect-ratio:9/16}
+.film{position:relative}
+.film-go{position:absolute;left:50%;bottom:5%;width:84px;height:84px;margin-left:-42px;border-radius:50%;border:2px solid #ffd37a;background:#0b0d15d9;color:#ffd37a;font-size:32px;line-height:1;padding:0 0 0 7px;cursor:pointer;box-shadow:0 0 34px #ffa04a66}
+.film.tall .film-go{bottom:14%}
+.film:not(.tall) video[src*=how-it-grew]+.film-go{left:auto;right:3%}   /* clear of the caption in its picture */
+.film-go:hover{background:#eaa94a;color:#1a1206}
+.film-go:focus-visible{outline:2px solid #62d6d6;outline-offset:3px}
 .launch{background:radial-gradient(ellipse at 50% -40%,#eaa94a40,transparent 70%),#141026;border:1px solid var(--accent);border-radius:10px;padding:12px 14px;margin:16px 0}
 .launch b{color:#f3d36b}
 .b5{background:linear-gradient(180deg,#101a2e,#0d1020);border:1px solid #3c60d2;border-radius:10px;padding:12px 14px;margin:14px 0}
@@ -30,33 +35,35 @@ video{max-width:340px;margin:16px auto}
 .price .box{margin:0}
 .price b{display:block;color:var(--accent);font-size:15px}
 .price .cost{font-size:22px;color:#f6f2e4;margin:4px 0}
+.shots img{width:100%}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:12px 0}
-nav{font-size:13px;color:var(--dim);margin-top:40px;border-top:1px solid var(--line);padding-top:14px}
+nav{display:flex;flex-wrap:wrap;row-gap:6px;font-size:13px;color:var(--dim);margin-top:40px;border-top:1px solid var(--line);padding-top:14px}
 nav a{margin-right:12px}
 </style>
 </head>
 <body>
 <main>
-<img src="../media/banner.gif" alt="Lanterns of the Undervault: héroes en pixel art bajo una linterna que se apaga" width="720" height="197">
+<img src="../media/pages/heroes.webp" alt="Las doce clases, una mujer y un hombre de cada una, en la Puerta Norte de Emberfall" width="1536" height="896">
 <h1>Lanterns of the Undervault</h1>
 <p class="dim">Un juego de mazmorras en texto al estilo de los viejos MUD, con héroes en pixel art. Hecho por A-Theme.</p>
 <a class="play" href="./">Juega en tu navegador</a>
-<div class="launch" data-five="1" hidden><b>La tienda está abierta, y el Libro V ya está aquí.</b> El Libro I sigue siendo gratis. El juego completo es una sola compra: los Libros II a V, y todos los libros que están por venir.</div>
+<div class="launch"><b>Seis libros ya están aquí.</b> El Libro I es gratis. El juego completo es una sola compra: los Libros II a VI, y todos los libros que están por venir.</div>
 
 <p>Emberfall se construyó sobre una tapa. Hace trescientos años la Orden de la Linterna encadenó algo bajo la ciudad, y cinco Piedras guardianas sostienen el sello. Esta noche la Última Linterna se ha vuelto azul. Tú has respondido.</p>
 <p>Cada sala está escrita en prosa. Cada orden es una palabra que escribes o un botón que tocas. Y cada espada, bastón y armadura que encuentras aparece en tu héroe en pixel art.</p>
 
-<video data-launch="before" src="../media/teaser-launch.mp4" poster="../media/teaser-launch-poster.jpg" controls preload="none" playsinline width="1080" height="1920"></video>
-<video data-launch="after" hidden src="../media/teaser.mp4" poster="../media/teaser-poster.jpg" controls preload="none" playsinline width="1080" height="1920"></video>
+<h2>Conoce al viejo Mott</h2>
+<p>Cava las tumbas de Emberfall, y es quien cuenta esta historia. Sube el volumen: habla en inglés.</p>
+<video src="../media/mott-intro.mp4" poster="../media/mott-intro-poster.jpg" data-tall="media/mott-intro-tall.mp4" data-tall-poster="../media/mott-intro-tall-poster.jpg" aria-label="El viejo Mott, el sepulturero de Emberfall, se presenta. Sus palabras aparecen en la pantalla, en inglés." controls preload="none" playsinline width="1920" height="1080"></video>
 
 <h2>Qué contiene</h2>
 <ul>
-<li><b>Doce clases</b>: Warrior, Mage, Rogue, Cleric, Ranger, Necromancer, Druid, Brawler, Demon, Scion, Elementalist y Worg, cada una con sus propias habilidades, talentos y títulos.</li>
-<li data-five="0"><b>Una historia en ocho libros.</b> Cuatro ya están aquí: ochenta pisos, veinte jefes de historia, y cada libro termina con una elección. Los Libros V a VIII están en camino, empezando por <i>El Reino Silencioso</i>, y vienen con el juego completo.</li><li data-five="1" hidden><b>Una historia en ocho libros.</b> Cinco ya están aquí: cien pisos, veinticinco jefes de la historia, y cada libro termina con una elección. Los Libros VI a VIII están en camino, y vienen con el juego completo.</li>
-<li><b>Jefes que te avisan</b>: cada jefe te muestra lo que va a hacer. Defiende, esquiva o rómpelo con una habilidad o un aturdimiento, y ojo con la finta.</li>
+<li><b>Doce clases</b>: Guerrero, Mago, Pícaro, Clérigo, Explorador, Nigromante, Druida, Púgil, Demonio, Vástago, Elementalista y Huargo, cada una con sus propias habilidades, talentos y títulos.</li>
+<li><b>Una historia en ocho libros.</b> Seis ya están aquí: cien pisos, un desierto abierto, treinta jefes de la historia, y cada libro termina con una elección. Los Libros VII y VIII están escritos y en camino, y vienen con el juego completo.</li>
+<li><b>Jefes que te avisan</b>: cada guardián te muestra lo que va a hacer. Defiende, esquiva o rómpelo con una habilidad o un aturdimiento, y ojo con la finta.</li>
 <li><b>Botín que se ve</b>: las armas y armaduras cambian el aspecto de tu héroe, con legendarios, conjuntos de clase y encantamientos.</li>
 <li><b>Mazmorras secundarias</b> con cuatro niveles de dificultad, un Abismo sin fin con clasificación, y una mazmorra diaria.</li>
-<li><b>Desafíos secundarios tras los muros</b>: algunos muros solo se abren con la habilidad propia de tu clase, y tras ellos esperan ajedrez en una corte ahogada, una defensa de torres en la nieve, una prueba de forja, una carrera escaleras arriba y más, cada uno con cuatro niveles y un premio propio. Y secretos, para los curiosos.</li>
+<li><b>Desafíos secundarios tras los muros</b>: algunos muros esconden una sala, y tu clase tiene su propia forma de entrar. Detrás: ajedrez en una corte ahogada, una defensa de torres en la nieve, una prueba de forja, una carrera escaleras abajo y más, cada uno con cuatro niveles y un premio propio. Y secretos, para los curiosos.</li>
 <li><b>Amigos</b>: charla en la Sala Común (un chat para todos los que están en línea, que guarda el último día), compite en la misma semilla, juega en directo con ellos en el mismo piso o forma un grupo de cuatro para las incursiones. ¿Nadie libre? Los fantasmas de tu linaje ocupan los asientos vacíos.</li>
 <li><b>Un legado</b> que sobrevive a tus héroes: reliquias familiares que crecen con quien las lleva, una cripta familiar que recuerda a cada héroe Hardcore caído, y la Sala de los Ecos de cada guardián que has vencido.</li>
 <li>Mascotas que domar y criar a lo largo de diez formas, en cinco rarezas; modo Hardcore, compatibilidad con mandos, y se juega sin conexión.</li>
@@ -64,37 +71,49 @@ nav a{margin-right:12px}
 <li>Muchos sonidos de combate vienen de Freesound, compartidos con licencia CC0, de Reitanna, NeoSpica, nekoninja, spookymodem, magnuswaker, Sadiquecat, qubodup, AbuNijmeh, martian, SamsterBirdies, LucasDuff, 89o, CogFireStudios, MadPanCake, randbsoundbites, LilMati, rafaelzimrp, Paul368, FlameEagle, Hugofski, Magnesus, SieuAmThanh, ThePriest909, The_Sean_, saturdaysoundguy, freefire66, Ekokubza123, colorsCrimsonTears, BFMGames, Vinni_R, IanStarGem, ThePig01, dermoid_cyst, sleepCircle, mag__, fonografico, bone666138, hamzasolom20, Joao_Janz, braqoon, sushiman2000, MarknKris1996, punisherdan y Bananaboatman33.</li>
 </ul>
 <div class="shots">
-<img src="../media/classes.png" alt="Las doce clases" loading="lazy">
-<img src="../media/gear-weapons.png" alt="Armas que se ven en tu héroe" loading="lazy">
-<img src="../media/gallery.png" alt="Escenas del juego" loading="lazy">
-<img src="../media/side-challenges.gif" alt="Quince desafíos secundarios, cada uno en su propia imagen" loading="lazy">
+<img src="../media/pages/read-dodge.webp" alt="Las mejillas de Grisholt se hinchan de bilis negra: esquiva" loading="lazy" width="640" height="448">
+<img src="../media/pages/loot.webp" alt="Diez tipos de armas, y piezas únicas" loading="lazy" width="1536" height="672">
+<img src="../media/pages/people.webp" alt="La gente de Emberfall alrededor de la fuente" loading="lazy" width="1536" height="896">
+<img src="../media/pages/pets.webp" alt="Mascotas en el jardín de Lily" loading="lazy" width="1536" height="896">
+<img src="../media/pages/raid-colossus.webp" alt="El Coloso de Latón" loading="lazy" width="768" height="448">
+<img src="../media/pages/raid-lily.webp" alt="Lily la Sweethang en su jardín" loading="lazy" width="768" height="448">
 </div>
 
+<h2>De una sola linterna a todo esto</h2>
+<p>Dónde empezó el juego, el 3 de octubre de 2026, y todo en lo que se ha convertido desde entonces. Imágenes, palabras (en inglés) y música.</p>
+<video src="../media/how-it-grew.mp4" poster="../media/how-it-grew-poster.jpg" data-tall="media/how-it-grew-tall.mp4" data-tall-poster="../media/how-it-grew-tall-poster.jpg" aria-label="Cómo creció el juego, desde su primera noche hasta hoy, en imágenes, palabras y música." controls preload="none" playsinline width="1920" height="1080"></video>
+
+<h2>Libro VI: El Desierto del Reloj de Arena</h2>
+<div class="b5"><img src="../media/pages/book6.webp" alt="La Última Hora ante la Puerta del Reloj de Arena, con Sahl, Borb el Corredor del Lodo, la Abuela Mediodía y el Rey del Reloj de Sol" loading="lazy" width="1536" height="896">
+<p>A nueve días al sur empieza la arena, y en medio de ella se alza Bab as-Sa'a, un pueblo construido alrededor de un reloj de arena al que nadie ha dado la vuelta en cuarenta años. Más allá está la Puerta del Reloj de Arena, que lleva cuarenta años devorando las horas de Rimal.</p>
+<ul><li><b>Un solo desierto abierto</b> que se cruza de hito en hito, con cinco guardianes en el camino. Lleva agua, o acabarás Sediento.</li><li><b>Cien clases de monturas</b> para comprar, domar o ganar, cada una con un don propio.</li><li><b>Quince ampolletas</b>, cada una con una hora que alguien regaló, y tres finales.</li><li><b>Dos desafíos secundarios:</b> la Carrera del Cartógrafo y la Prueba por Parejas.</li><li><b>Una incursión:</b> las Horas que Nadie Quería.</li></ul>
+<p><b>Ya disponible.</b> Viene con el juego completo.</p></div>
+
 <h2>Libro V: El Reino Silencioso</h2>
-<div class="b5"><img src="../media/book5.gif" alt="Los cinco guardianes del Libro V y sus dos incursiones" loading="lazy" width="842" height="420">
+<div class="b5"><img src="../media/pages/book5.webp" alt="El Oyente en la Catedral Silenciosa, con Madre Silencio, el No Dicho, Lengua Vieja y el Chantre Amsel" loading="lazy" width="1536" height="896">
 <p>Tras la guerra, un enviado de Marrowgate espera en la Plaza, y la capitana Varo te lleva por mar hacia el oeste. Marrowgate es una ciudad donde nadie habla más alto que un susurro, y bajo su catedral está la cuarta puerta. Lo que hay detrás no tiene hambre, ni sed, ni frío. Está solo, y guarda cada sonido que oye.</p>
 <ul><li><b>Veinte pisos y cinco guardianes</b>, desde Madre Silencio en los muelles hasta el Oyente bajo el coro.</li><li><b>El silencio:</b> cada sonido que haces llena una barra de ruido, y algo está escuchando.</li><li><b>Tres facciones</b> de Marrowgate te piden que elijas, un acto cada vez.</li><li><b>Tres desafíos secundarios:</b> los Pozos del Susurro, el Duelo Silencioso y el Repique Ahogado.</li><li><b>Dos incursiones:</b> los Cien Callados, y el Niño que se Quedó.</li></ul>
-<p data-five="1" hidden><b>Ya disponible.</b> Viene con el juego completo; los Fundadores conservan los Libros I a IV.</p><p data-launch="after" data-five="0" hidden><b>En camino.</b> Viene con el juego completo; los Fundadores conservan los Libros I a IV.</p></div>
+<p><b>Ya disponible.</b> Viene con el juego completo; los Fundadores conservan los Libros I a IV.</p></div>
 
 <h2>Precio</h2>
 <div class="price">
 <div class="box"><b>Libro I</b><div class="cost">Gratis</div>Toda la primera historia, sus mazmorras secundarias y el Abismo. Sin cuenta, sin anuncios, sin límite de tiempo.</div>
-<div class="box"><b>El juego completo</b><div class="cost">CA$6.99</div>Una compra única, no una suscripción. <span data-five="0">Los Libros II a IV</span><span data-five="1" hidden>Los Libros II a V</span>, cada mazmorra secundaria e incursión, y todos los libros que están por venir en la historia de las siete puertas (Libros V a VIII). Inicia sesión y es tuyo en cada dispositivo: cualquier navegador en un PC, Mac o Chromebook, una Steam Deck, un iPhone o iPad, y la app de Android.</div>
+<div class="box"><b>El juego completo</b><div class="cost">CA$6.99</div>Una compra única, no una suscripción. Los Libros II a VI, cada mazmorra secundaria e incursión, y todos los libros que están por venir en la historia de las siete puertas (Libros VII y VIII). Inicia sesión y es tuyo en cada dispositivo: cualquier navegador en un PC, Mac o Chromebook, una Steam Deck, un iPhone o iPad, y la app de Android.</div>
 </div>
 <ul>
-<li>Compras el juego completo dentro del juego: abre el menú y elige <b>Consigue el juego completo</b>. El pago lo gestiona <a href="https://stripe.com">Stripe</a> (lo verás como <b>Link</b>), el vendedor oficial, que también se encarga de los impuestos y los recibos. Funcionan las tarjetas, Apple Pay y Google Pay.</li>
+<li>Compras el juego completo dentro del juego: abre el menú, luego <b>General</b>, y elige <b>Consigue el juego completo</b>. El pago lo gestiona <a href="https://stripe.com">Stripe</a> (lo verás como <b>Link</b>), el vendedor oficial, que también se encarga de los impuestos y los recibos. Funcionan las tarjetas, Apple Pay y Google Pay.</li>
 <li>En la app de Android también puedes comprar un desbloqueo solo para Android a través de Google Play, al precio que aparezca allí.</li>
 <li>Las historias más allá de las siete puertas podrían venderse más adelante como expansiones aparte. Todo lo que ya hayas comprado sigue siendo tuyo.</li>
-<li><span data-launch="after" hidden>La tienda abrió el 24 de noviembre de 2026. Las cuentas creadas antes de esa fecha, y los héroes que ya estaban en su dispositivo antes de esa fecha, son Fundadores y conservan los Libros I a IV para siempre.</span> El Libro V y los libros siguientes vienen con el juego completo.</li>
+<li>La tienda abrió el 24 de noviembre de 2026. Los Fundadores, todos los que jugaron antes de esa fecha con cuenta o como invitados, conservan los Libros I a IV para siempre: con una cuenta creada antes de esa fecha, en cada dispositivo donde inicies sesión; como invitado, en los héroes que tenías entonces, en el mismo navegador o la misma app. No hay nada que reclamar. El Libro V y los libros siguientes vienen con el juego completo.</li>
 </ul>
 <p>Reembolsos: dentro de los 14 días siguientes a la compra, por cualquier motivo. Consulta la <a href="refund.html">política de reembolsos</a>.</p>
 
 <h2>Dónde jugar</h2>
-<p>El juego completo funciona en todos ellos. Inicia sesión (Google o Discord) y tus héroes y tu compra te siguen de uno a otro.</p>
+<p>El juego completo funciona en todos ellos. Inicia sesión (con Google, Discord o un código por correo) y tus héroes y tu compra te siguen de uno a otro.</p>
 <ul>
 <li><b>PC, Mac, Linux o Chromebook:</b> abre <a href="./">playundervault.com</a> en cualquier navegador. Para instalarlo como app, usa Chrome o Edge y haz clic en el icono de instalar de la barra de direcciones. Los mandos funcionan.</li>
 <li><b>Steam Deck:</b> pulsa el botón Steam, luego Apagar, Cambiar al escritorio. Abre el menú de aplicaciones abajo a la izquierda, luego Sistema, Konsole, y pega <code>curl -fsSL https://playundervault.com/steamdeck.sh | bash</code> (Steam + X saca el teclado). Cuando ponga Done, haz doble clic en Volver al modo de juego: el juego está en tu Biblioteca, en No-Steam.</li>
-<li><b>iPhone y iPad:</b> abre playundervault.com en Safari, toca Compartir y luego Añadir a pantalla de inicio. Funciona a pantalla completa y sin conexión, como una app.</li>
+<li><b>iPhone y iPad:</b> abre playundervault.com en Safari, toca Compartir y luego Añadir a pantalla de inicio. Funciona a pantalla completa y sin conexión, como una app. Todavía no hay app para iOS, y no te hace falta: es el juego completo.</li>
 <li><b>Android:</b> abre playundervault.com en Chrome, toca el menú (⋮) y luego Instalar aplicación. O consíguelo en <a href="https://play.google.com/store/apps/details?id=ca.atheme.undervault">Google Play</a>, o descarga <a href="https://github.com/A-Theme/undervault/releases/latest/download/undervault.apk">undervault.apk</a>.</li>
 </ul>
 
@@ -104,7 +123,8 @@ nav a{margin-right:12px}
 
 <nav><a href="./">Jugar</a><a href="about.html">Acerca de</a><a href="https://play.google.com/store/apps/details?id=ca.atheme.undervault">Google Play</a><a href="https://discord.gg/tyuyfxy9UA">Discord</a><a href="terms.html">Términos</a><a href="refund.html">Reembolsos</a><a href="privacy.html">Privacidad</a><a href="mailto:support@playundervault.com">Contacto</a></nav>
 </main>
-<script>/* the launch: data-launch="before" lines show until the store opens and "after" ones from then on (tools/build.js stamps the moment from STORE_OPENS in src/store.js); data-five="1" lines once Book V is out (the store open in a build with Book V), "0" ones until then */
-(function(){var a=Date.now()>=1795561200000,five=a&&5>=5;[].forEach.call(document.querySelectorAll('[data-launch],[data-five]'),function(e){var l=e.getAttribute('data-launch'),f=e.getAttribute('data-five');e.hidden=!((l==null||(l==='after')===a)&&(f==null||(f==='1')===five));});})();</script>
+<script>/* on a phone held upright, the films' own tall cut */if(matchMedia('(max-width:600px) and (orientation:portrait)').matches)[].forEach.call(document.querySelectorAll('video[data-tall]'),function(v){v.poster=v.getAttribute('data-tall-poster');v.src=v.getAttribute('data-tall');v.className+=' tall';v.width=1080;v.height=1920;});
+/* a big play button on each film; the browser's own controls once it runs */[].forEach.call(document.querySelectorAll('video'),function(v){var b=document.createElement('button'),d=document.createElement('div');d.className='film'+(/tall/.test(v.className)?' tall':'');b.type='button';b.className='film-go';b.textContent='▶';b.setAttribute('aria-label',v.getAttribute('aria-label')||'');v.parentNode.insertBefore(d,v);d.appendChild(v);d.appendChild(b);v.removeAttribute('controls');
+    function go(){v.controls=true;b.style.display='none';}b.onclick=function(){go();v.play();};v.addEventListener('play',go);});</script>
 </body>
 </html>

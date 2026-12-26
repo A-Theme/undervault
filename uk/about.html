@@ -16,9 +16,14 @@ h1{font-size:24px;color:var(--accent);margin:18px 0 4px;letter-spacing:.04em}
 h2{font-size:16px;color:var(--accent);margin:34px 0 8px}
 p,li{margin:0 0 10px}ul{padding-left:20px;margin:0 0 10px}
 a{color:#62d6d6}
-img,video{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px;image-rendering:pixelated}
-video{max-width:340px;margin:16px auto}
-[hidden]{display:none!important}
+img,video{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+video{width:100%;aspect-ratio:16/9;background:#05060b;margin:16px auto}video.tall{max-width:400px;aspect-ratio:9/16}
+.film{position:relative}
+.film-go{position:absolute;left:50%;bottom:5%;width:84px;height:84px;margin-left:-42px;border-radius:50%;border:2px solid #ffd37a;background:#0b0d15d9;color:#ffd37a;font-size:32px;line-height:1;padding:0 0 0 7px;cursor:pointer;box-shadow:0 0 34px #ffa04a66}
+.film.tall .film-go{bottom:14%}
+.film:not(.tall) video[src*=how-it-grew]+.film-go{left:auto;right:3%}   /* clear of the caption in its picture */
+.film-go:hover{background:#eaa94a;color:#1a1206}
+.film-go:focus-visible{outline:2px solid #62d6d6;outline-offset:3px}
 .launch{background:radial-gradient(ellipse at 50% -40%,#eaa94a40,transparent 70%),#141026;border:1px solid var(--accent);border-radius:10px;padding:12px 14px;margin:16px 0}
 .launch b{color:#f3d36b}
 .b5{background:linear-gradient(180deg,#101a2e,#0d1020);border:1px solid #3c60d2;border-radius:10px;padding:12px 14px;margin:14px 0}
@@ -30,33 +35,35 @@ video{max-width:340px;margin:16px auto}
 .price .box{margin:0}
 .price b{display:block;color:var(--accent);font-size:15px}
 .price .cost{font-size:22px;color:#f6f2e4;margin:4px 0}
+.shots img{width:100%}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:12px 0}
-nav{font-size:13px;color:var(--dim);margin-top:40px;border-top:1px solid var(--line);padding-top:14px}
+nav{display:flex;flex-wrap:wrap;row-gap:6px;font-size:13px;color:var(--dim);margin-top:40px;border-top:1px solid var(--line);padding-top:14px}
 nav a{margin-right:12px}
 </style>
 </head>
 <body>
 <main>
-<img src="../media/banner.gif" alt="Lanterns of the Undervault: піксельні герої під мерехтливим ліхтарем" width="720" height="197">
+<img src="../media/pages/heroes.webp" alt="Дванадцять класів, жінка й чоловік кожного, біля Північних воріт Емберфолу" width="1536" height="896">
 <h1>Lanterns of the Undervault</h1>
 <p class="dim">Текстова гра-підземелля в дусі старих MUD, з героями в піксельній графіці. Від A-Theme.</p>
 <a class="play" href="./">Грати в браузері</a>
-<div class="launch" data-five="1" hidden><b>Крамниця відкрита, і Книга V вже тут.</b> Книга I досі безкоштовна. Повна гра — одна покупка: Книги II–V і всі книги, що ще вийдуть.</div>
+<div class="launch"><b>Шість книг уже тут.</b> Книга I безкоштовна. Повна гра — одна покупка: Книги II–VI і всі книги, що ще вийдуть.</div>
 
 <p>Емберфол збудовано на кришці. Триста років тому Орден Ліхтаря закував щось під містом, і п'ять Каменів-оберегів тримають печатку. Цієї ночі Останній Ліхтар засвітився синім. І ти відповідаєш на поклик.</p>
 <p>Кожна кімната написана прозою. Кожна команда — це слово, яке ти набираєш, або кнопка, яку торкаєшся. І кожен меч, посох і обладунок, які ти знаходиш, з'являються на твоєму піксельному герої.</p>
 
-<video data-launch="before" src="../media/teaser-launch.mp4" poster="../media/teaser-launch-poster.jpg" controls preload="none" playsinline width="1080" height="1920"></video>
-<video data-launch="after" hidden src="../media/teaser.mp4" poster="../media/teaser-poster.jpg" controls preload="none" playsinline width="1080" height="1920"></video>
+<h2>Познайомся зі старим Моттом</h2>
+<p>Він копає могили в Емберфолі, і саме він розповідає цю історію. Увімкни звук: він говорить англійською.</p>
+<video src="../media/mott-intro.mp4" poster="../media/mott-intro-poster.jpg" data-tall="media/mott-intro-tall.mp4" data-tall-poster="../media/mott-intro-tall-poster.jpg" aria-label="Старий Мотт, гробар Емберфолу, розповідає про себе. Його слова видно на екрані, англійською." controls preload="none" playsinline width="1920" height="1080"></video>
 
 <h2>Що в ній є</h2>
 <ul>
-<li><b>Дванадцять класів</b>: Warrior, Mage, Rogue, Cleric, Ranger, Necromancer, Druid, Brawler, Demon, Scion, Elementalist і Worg, кожен зі своїми вміннями, талантами й титулами.</li>
-<li data-five="0"><b>Історія у восьми книгах.</b> Чотири вже тут: вісімдесят поверхів, двадцять сюжетних босів, і кожна книга закінчується вибором. Книги V–VIII вже в дорозі, починаючи з <i>«Тихого королівства»</i>, і вони входять до повної гри.</li><li data-five="1" hidden><b>Історія у восьми книгах.</b> П'ять уже тут: сто поверхів, двадцять п'ять сюжетних босів, і кожна книга закінчується вибором. Книги VI–VIII уже в дорозі, і вони входять у повну гру.</li>
-<li><b>Боси, що попереджають</b>: кожен бос показує, що збирається зробити. Захищайся, ухиляйся або зламай його задум умінням чи оглушенням — і стережися фінту.</li>
+<li><b>Дванадцять класів</b>: Воїн, Маг, Розбійник, Клірик, Слідопит, Некромант, Друїд, Боєць, Демон, Нащадок, Елементаліст і Ворг, кожен зі своїми вміннями, талантами й титулами.</li>
+<li><b>Історія у восьми книгах.</b> Шість уже тут: сто поверхів, відкрита пустеля, тридцять сюжетних босів, і кожна книга закінчується вибором. Книги VII і VIII написані й уже в дорозі, і вони входять у повну гру.</li>
+<li><b>Боси, що попереджають</b>: кожен вартовий показує, що збирається зробити. Захищайся, ухиляйся або зламай його задум умінням чи оглушенням — і стережися фінту.</li>
 <li><b>Здобич, яку видно</b>: зброя й обладунки змінюють вигляд твого героя, є легендарні речі, класові комплекти й чари.</li>
 <li><b>Бічні підземелля</b> чотирьох рівнів складності, безкінечна Безодня з таблицею лідерів і щоденне підземелля.</li>
-<li><b>Побічні випробування за стінами</b>: деякі стіни відчиняються лише власному вмінню твого класу, а за ними чекають шахи в затопленому дворі, оборона вежі в снігу, ковальська проба, перегони вгору сходами й не тільки, кожне з чотирма рівнями й власною нагородою. І таємниці — для допитливих.</li>
+<li><b>Побічні випробування за стінами</b>: деякі стіни ховають кімнату, і твій клас має власний спосіб увійти. За ними — шахи в затопленому дворі, оборона вежі в снігу, ковальська проба, перегони вниз сходами й не тільки, кожне з чотирма рівнями й власною нагородою. І таємниці для допитливих.</li>
 <li><b>Друзі</b>: спілкуйся в Загальній залі (чат для всіх, хто онлайн, де зберігається останній день), змагайся на тому самому сіді, грай наживо разом на одному поверсі або збери загін із чотирьох для рейдів. Ніхто не вільний? Привиди твого роду займуть порожні місця.</li>
 <li><b>Спадок</b>, що переживе твоїх героїв: родові реліквії, які ростуть із тим, хто їх носить, родинна крипта, що пам'ятає кожного полеглого героя Hardcore, і Зала Відлунь кожного переможеного тобою вартового.</li>
 <li>Улюбленці, яких можна приручити й виростити через десять форм п'яти рідкостей; режим Hardcore, підтримка контролерів, і гра працює офлайн.</li>
@@ -64,37 +71,49 @@ nav a{margin-right:12px}
 <li>Багато звуків бою взято з Freesound за ліцензією CC0. Їхні автори: Reitanna, NeoSpica, nekoninja, spookymodem, magnuswaker, Sadiquecat, qubodup, AbuNijmeh, martian, SamsterBirdies, LucasDuff, 89o, CogFireStudios, MadPanCake, randbsoundbites, LilMati, rafaelzimrp, Paul368, FlameEagle, Hugofski, Magnesus, SieuAmThanh, ThePriest909, The_Sean_, saturdaysoundguy, freefire66, Ekokubza123, colorsCrimsonTears, BFMGames, Vinni_R, IanStarGem, ThePig01, dermoid_cyst, sleepCircle, mag__, fonografico, bone666138, hamzasolom20, Joao_Janz, braqoon, sushiman2000, MarknKris1996, punisherdan і Bananaboatman33.</li>
 </ul>
 <div class="shots">
-<img src="../media/classes.png" alt="Дванадцять класів" loading="lazy">
-<img src="../media/gear-weapons.png" alt="Зброя, яку видно на герої" loading="lazy">
-<img src="../media/gallery.png" alt="Сцени з гри" loading="lazy">
-<img src="../media/side-challenges.gif" alt="П'ятнадцять побічних випробувань, кожне на власній картинці" loading="lazy">
+<img src="../media/pages/read-dodge.webp" alt="Щоки Грізгольта надимаються від чорної жовчі: ухиляйся" loading="lazy" width="640" height="448">
+<img src="../media/pages/loot.webp" alt="Десять видів зброї й унікальні речі" loading="lazy" width="1536" height="672">
+<img src="../media/pages/people.webp" alt="Мешканці Емберфолу біля фонтана" loading="lazy" width="1536" height="896">
+<img src="../media/pages/pets.webp" alt="Улюбленці в саду Лілі" loading="lazy" width="1536" height="896">
+<img src="../media/pages/raid-colossus.webp" alt="Латунний Колос" loading="lazy" width="768" height="448">
+<img src="../media/pages/raid-lily.webp" alt="Лілі Світгенг у своєму саду" loading="lazy" width="768" height="448">
 </div>
 
+<h2>Від одного ліхтаря до всього цього</h2>
+<p>З чого гра почалася 3 жовтня 2026 року і чим вона стала відтоді. Малюнки, слова (англійською) й музика.</p>
+<video src="../media/how-it-grew.mp4" poster="../media/how-it-grew-poster.jpg" data-tall="media/how-it-grew-tall.mp4" data-tall-poster="../media/how-it-grew-tall-poster.jpg" aria-label="Як гра росла від першого вечора до сьогодні: у малюнках, словах і музиці." controls preload="none" playsinline width="1920" height="1080"></video>
+
+<h2>Книга VI: Пустеля Пісочного Годинника</h2>
+<div class="b5"><img src="../media/pages/book6.webp" alt="Остання Година перед Дверима-Годинником, а з нею Сахл, Борб Мулобіг, Бабуся Полудень і Король Сонячного Годинника" loading="lazy" width="1536" height="896">
+<p>За дев'ять днів на південь починається пісок, а посеред нього стоїть Баб ас-Саа, містечко довкола пісочного годинника, якого ніхто не перевертав сорок років. За ним стоять Двері-Годинник, які вже сорок років поїдають години Рімалу.</p>
+<ul><li><b>Одна відкрита пустеля</b>, яку перетинають від віхи до віхи, і п'ять вартових на шляху. Бери воду, бо станеш Спраглим.</li><li><b>Сто видів скакунів</b>, яких можна купити, приручити чи виграти, і в кожного свій дар.</li><li><b>П'ятнадцять годиничків</b>, у кожному година, яку хтось віддав, і три кінцівки.</li><li><b>Два побічні випробування:</b> Біг Картографа і Парне випробування.</li><li><b>Один рейд:</b> Години, яких ніхто не хотів.</li></ul>
+<p><b>Уже вийшла.</b> Вона входить у повну гру.</p></div>
+
 <h2>Книга V: Тихе королівство</h2>
-<div class="b5"><img src="../media/book5.gif" alt="П'ятеро вартових Книги V і два її рейди" loading="lazy" width="842" height="420">
+<div class="b5"><img src="../media/pages/book5.webp" alt="Слухач у Мовчазному соборі, а з ним Матінка Тиша, Невимовлене, Старий Язик і Кантор Амзель" loading="lazy" width="1536" height="896">
 <p>Після війни на Площі чекає посланець із Марровгейта, і капітанка Варо везе тебе морем на захід. Марровгейт — місто, де ніхто не говорить голосніше за шепіт, а під його собором — четверті двері. Те, що за ними, не голодне, не спрагле й не змерзле. Воно самотнє, і зберігає кожен звук, який чує.</p>
 <ul><li><b>Двадцять поверхів і п'ятеро вартових</b> — від Матінки Тиші на пристані до Слухача під хором.</li><li><b>Тиша:</b> кожен твій звук наповнює шкалу шуму, і щось слухає.</li><li><b>Три фракції</b> Марровгейта просять тебе обрати, акт за актом.</li><li><b>Три побічні випробування:</b> Шепітні криниці, Мовчазний поєдинок і Приглушений передзвін.</li><li><b>Два рейди:</b> Сто Затихлих і Хлопчик, що лишився.</li></ul>
-<p data-five="1" hidden><b>Уже вийшла.</b> Вона входить у повну гру; Засновники зберігають Книги I–IV.</p><p data-launch="after" data-five="0" hidden><b>Уже в дорозі.</b> Вона входить у повну гру; Засновники зберігають Книги I–IV.</p></div>
+<p><b>Уже вийшла.</b> Вона входить у повну гру; Засновники зберігають Книги I–IV.</p></div>
 
 <h2>Ціна</h2>
 <div class="price">
 <div class="box"><b>Книга I</b><div class="cost">Безкоштовно</div>Уся перша історія, її бічні підземелля й Безодня. Без акаунта, без реклами, без обмежень у часі.</div>
-<div class="box"><b>Повна гра</b><div class="cost">CA$6.99</div>Одноразова покупка, не підписка. <span data-five="0">Книги II–IV</span><span data-five="1" hidden>Книги II–V</span>, кожне бічне підземелля й рейд і всі книги історії семи дверей, що ще вийдуть (Книги V–VIII). Увійди в обліковий запис — і гра твоя на кожному пристрої: у будь-якому браузері на ПК, Mac чи Chromebook, на Steam Deck, iPhone чи iPad і в застосунку для Android.</div>
+<div class="box"><b>Повна гра</b><div class="cost">CA$6.99</div>Одноразова покупка, не підписка. Книги II–VI, кожне бічне підземелля й рейд і всі книги історії семи дверей, що ще вийдуть (Книги VII і VIII). Увійди в обліковий запис — і гра твоя на кожному пристрої: у будь-якому браузері на ПК, Mac чи Chromebook, на Steam Deck, iPhone чи iPad і в застосунку для Android.</div>
 </div>
 <ul>
-<li>Повну гру купують у самій грі: відкрий меню й вибери <b>Отримати повну гру</b>. Оплату обробляє <a href="https://stripe.com">Stripe</a> (ти побачиш назву <b>Link</b>) — офіційний продавець, який також займається податками й чеками. Працюють картки, Apple Pay і Google Pay.</li>
+<li>Повну гру купують у самій грі: відкрий меню, тоді <b>Загальні</b>, і вибери <b>Отримати повну гру</b>. Оплату обробляє <a href="https://stripe.com">Stripe</a> (ти побачиш назву <b>Link</b>) — офіційний продавець, який також займається податками й чеками. Працюють картки, Apple Pay і Google Pay.</li>
 <li>У застосунку для Android можна також купити розблокування лише для Android через Google Play, за ціною, вказаною там.</li>
 <li>Історії поза сімома дверима можуть пізніше продаватися як окремі доповнення. Усе, що вже куплено, лишається твоїм.</li>
-<li><span data-launch="after" hidden>Крамниця відкрилася 24 листопада 2026 року. Облікові записи, створені до цієї дати, і герої, що були на своєму пристрої до неї, є Засновниками й зберігають Книги I–IV назавжди.</span> Книга V і наступні книги входять до повної гри.</li>
+<li>Крамниця відкрилася 24 листопада 2026 року. Засновники, тобто всі, хто грав до цієї дати з обліковим записом чи як гість, зберігають Книги I–IV назавжди: з обліковим записом, створеним до цієї дати, — на кожному пристрої, де ти входиш; як гість — на героях, що були в тебе тоді, у тому самому браузері чи застосунку. Нічого не треба отримувати окремо. Книга V і наступні книги входять до повної гри.</li>
 </ul>
 <p>Повернення коштів: протягом 14 днів після покупки, з будь-якої причини. Див. <a href="refund.html">правила повернення</a>.</p>
 
 <h2>Де грати</h2>
-<p>Уся гра працює на кожному з цих пристроїв. Увійди (через Google чи Discord) — і твої герої та покупка підуть за тобою з одного на інший.</p>
+<p>Уся гра працює на кожному з цих пристроїв. Увійди (через Google, Discord або за кодом з пошти) — і твої герої та покупка підуть за тобою з одного на інший.</p>
 <ul>
 <li><b>ПК, Mac, Linux чи Chromebook:</b> відкрий <a href="./">playundervault.com</a> у будь-якому браузері. Щоб установити як застосунок, скористайся Chrome чи Edge й натисни значок установлення в адресному рядку. Контролери працюють.</li>
 <li><b>Steam Deck:</b> натисни кнопку Steam, тоді Живлення, Перейти на робочий стіл. Відкрий меню застосунків унизу ліворуч, тоді Система, Konsole, і встав <code>curl -fsSL https://playundervault.com/steamdeck.sh | bash</code> (Steam + X відкриває клавіатуру). Коли з'явиться Done, двічі клацни «Повернутися в ігровий режим»: гра буде в Бібліотеці, у розділі Non-Steam.</li>
-<li><b>iPhone та iPad:</b> відкрий playundervault.com у Safari, торкнися «Поділитися», тоді «На початковий екран». Гра працює на весь екран і офлайн, як застосунок.</li>
+<li><b>iPhone та iPad:</b> відкрий playundervault.com у Safari, торкнися «Поділитися», тоді «На початковий екран». Гра працює на весь екран і офлайн, як застосунок. Застосунку для iOS поки що немає, та він і не потрібен: це повна гра.</li>
 <li><b>Android:</b> відкрий playundervault.com у Chrome, торкнися меню (⋮), тоді «Установити застосунок». Або встанови гру з <a href="https://play.google.com/store/apps/details?id=ca.atheme.undervault">Google Play</a> чи завантаж <a href="https://github.com/A-Theme/undervault/releases/latest/download/undervault.apk">undervault.apk</a>.</li>
 </ul>
 
@@ -104,7 +123,8 @@ nav a{margin-right:12px}
 
 <nav><a href="./">Грати</a><a href="about.html">Про гру</a><a href="https://play.google.com/store/apps/details?id=ca.atheme.undervault">Google Play</a><a href="https://discord.gg/tyuyfxy9UA">Discord</a><a href="terms.html">Умови</a><a href="refund.html">Повернення коштів</a><a href="privacy.html">Конфіденційність</a><a href="mailto:support@playundervault.com">Контакти</a></nav>
 </main>
-<script>/* the launch: data-launch="before" lines show until the store opens and "after" ones from then on (tools/build.js stamps the moment from STORE_OPENS in src/store.js); data-five="1" lines once Book V is out (the store open in a build with Book V), "0" ones until then */
-(function(){var a=Date.now()>=1795561200000,five=a&&5>=5;[].forEach.call(document.querySelectorAll('[data-launch],[data-five]'),function(e){var l=e.getAttribute('data-launch'),f=e.getAttribute('data-five');e.hidden=!((l==null||(l==='after')===a)&&(f==null||(f==='1')===five));});})();</script>
+<script>/* on a phone held upright, the films' own tall cut */if(matchMedia('(max-width:600px) and (orientation:portrait)').matches)[].forEach.call(document.querySelectorAll('video[data-tall]'),function(v){v.poster=v.getAttribute('data-tall-poster');v.src=v.getAttribute('data-tall');v.className+=' tall';v.width=1080;v.height=1920;});
+/* a big play button on each film; the browser's own controls once it runs */[].forEach.call(document.querySelectorAll('video'),function(v){var b=document.createElement('button'),d=document.createElement('div');d.className='film'+(/tall/.test(v.className)?' tall':'');b.type='button';b.className='film-go';b.textContent='▶';b.setAttribute('aria-label',v.getAttribute('aria-label')||'');v.parentNode.insertBefore(d,v);d.appendChild(v);d.appendChild(b);v.removeAttribute('controls');
+    function go(){v.controls=true;b.style.display='none';}b.onclick=function(){go();v.play();};v.addEventListener('play',go);});</script>
 </body>
 </html>
