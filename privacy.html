@@ -22,12 +22,12 @@ a{color:#62d6d6}
 <body>
 <main>
 <h1>Privacy</h1>
-<p class="dim">Lanterns of the Undervault · last updated 25 December 2026</p>
+<p class="dim">Lanterns of the Undervault · last updated 27 December 2026</p>
 
 <div class="box">The short version: the game keeps your heroes on your device. If you use the online features, the little they need goes to the game's server. If you sign in, your account and your saves go there too, so you can play on any device. There are no ads, no tracking and no analytics, and nothing is sold or shared for marketing. You can delete your account and everything in it from inside the game.</div>
 
 <h2>On your device</h2>
-<p>Your heroes, settings, friends list and friend code are saved in your browser's storage (or the app's) on your own device. They stay there unless you use the features below.</p>
+<p>Your heroes, settings, friends list and friend code are saved in your browser's storage (or the app's) on your own device. They stay there unless you use the features below. Your heroes lie under a seal that only the game can open.</p>
 
 <h2>The microphone</h2>
 <p>One page in the game asks you to say something aloud. The game uses the microphone only after you tap Speak on that page, and only for a few seconds. What you say is compared with the game's own recordings on your device. Nothing you say is recorded, kept or sent anywhere. The app asks for permission the first time; you can say no, and the rest of the game works the same.</p>
@@ -38,9 +38,10 @@ a{color:#62d6d6}
 <li><b>Leaderboards and seed races</b> (on unless you turn off "Send scores" in the menu): your hero's name, class, level, progress (floor reached, bosses, deaths, ending), the seed, and a random id for the run. These are public: anyone playing can see the boards.</li>
 <li><b>Live play and raids</b> (only when you turn them on): your hero's name, class, level, where you are in the dungeon, and what you say in chat, shared live with the other players on the same seed or in your party. Nothing is stored after you leave.</li>
 <li><b>Common Room chat</b> (only after you agree to the chat rules, and only while chat is on): your player name, friend code and what you write in the chatroom, sent to the players online and <b>kept on the game's server for 24 hours</b>, so players who come online later can read what they missed. After 24 hours it is deleted for good.</li>
-<li><b>Messages to one player</b>: sent live when they are online. When they are offline, a message is kept for them only if you are both signed in; only the two of you can read it, and it is deleted when it is 24 hours old.</li>
+<li><b>Messages to one player</b>: sent live when they are online, and sealed on the way, so that only the two of you can read them (when both of you have version 1.35.4 or newer). When they are offline, a message is kept for them only if you are both signed in; only the two of you can read it, and it is deleted when it is 24 hours old.</li>
 <li><b>Reports</b>: if someone reports you, your friend code, name and your last few lines as they saw them are kept so the report can be reviewed.</li>
-<li><b>Friends</b>: your friend code, player name, hero and where you are are shown to players who are on the friends lobby while you are online (turn this off with "Hide me" in the Common Room, under Settings). Invites and friend requests go only to the player they are for.</li>
+<li><b>Friends</b>: your friend code, player name, hero and where you are are shown to players who are on the friends lobby while you are online (turn this off with "Hide me" in the Common Room, under Settings). Invites are sealed for the player they are for, like messages; a friend request shows your name and friend code to them.</li>
+<li><b>Fair play</b> (whenever the game can reach its server, also with "Send scores" off): so that nobody can change a hero by hand and pass it off as played, the game asks its server about a hero that comes from an older version, a save code or another device, and tells it when a hero was changed outside the game. It sends that hero's run id, name, class, level, strength, gold, kills and progress, and, when something was changed, what was changed. The server keeps one line for each hero, and a log of what cannot have been played, which it deletes after a year. With them it keeps your account's id if you are signed in, and a scrambled form of your connection's address, never the address itself. This is used only to keep the leaderboards and what players give each other fair, and only the game's author can read it. The leaderboards show when a hero has been caught.</li>
 </ul>
 
 <h2>If you sign in</h2>
@@ -58,14 +59,15 @@ a{color:#62d6d6}
 <p>Book I is free. If you buy the full game:</p>
 <ul>
 <li><b>On the website</b>, <a href="https://stripe.com/privacy">Stripe</a> takes the payment as the seller of record, through its <a href="https://link.com/privacy">Link</a> checkout. Your card details, billing address and email go to them, never to the game. The game's server only records that your account owns the full game, with Stripe's payment number, so it unlocks wherever you sign in.</li>
-<li><b>In the Android app</b>, <a href="https://policies.google.com/privacy">Google Play</a> takes the payment and keeps the purchase with your Google account. The app only asks Google Play whether you own the full game; nothing about the purchase goes to the game's server.</li>
+<li><b>In the Android app</b>, <a href="https://policies.google.com/privacy">Google Play</a> takes the payment and keeps the purchase with your Google account. The app only asks Google Play whether you own the full game; nothing about that purchase goes to the game's server, unless you upgrade.</li>
+<li><b>If you upgrade in the Android app</b>, so the full game opens on the website too, the app gives Google Play your account's id (a random number, not your name or email) and sends the game's server the two purchases' codes from Google Play. The server checks them with Google and keeps their order numbers with your account.</li>
 </ul>
 
 <h2>Deleting your data</h2>
 <ul>
-<li><b>Everything:</b> in the game, open the menu, then <b>Account</b>, then <b>Delete my account</b>. This deletes your account, your profile, every cloud save, any of your chat messages still inside their 24 hours, and the record of a website purchase, at once and for good. Heroes saved on your devices stay there until you delete them.</li>
+<li><b>Everything:</b> in the game, open the menu, then <b>Account</b>, then <b>Delete my account</b>. This deletes your account, your profile, every cloud save, any of your chat messages still inside their 24 hours, and the record of a website purchase or an upgrade, at once and for good. Heroes saved on your devices stay there until you delete them.</li>
 <li><b>One hero:</b> delete it on the home screen; signed in, that deletes its cloud save too. The server keeps a deleted cloud save for 30 days, so a hero deleted by mistake can still be brought back, then deletes it for good. Deleting your account skips the 30 days.</li>
-<li><b>Scores</b> already on the public boards are not tied to your account and are not removed by deleting it; to have one taken down, open an issue at <a href="https://github.com/A-Theme/undervault/issues">github.com/A-Theme/undervault/issues</a>.</li>
+<li><b>Scores</b> already on the public boards and the fair play lines about your heroes are not tied to your account any more once it is deleted, and are not removed with it; to have one taken down, open an issue at <a href="https://github.com/A-Theme/undervault/issues">github.com/A-Theme/undervault/issues</a>.</li>
 </ul>
 
 <h2>Who else is involved</h2>

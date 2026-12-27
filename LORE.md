@@ -177,7 +177,9 @@ After the Hunger, a ship comes to Emberfall, the first in years: the **Dawnwake*
 
 **The sand-glasses.** Book VI's collectible: fifteen sand-glasses, each holding one hour somebody in Rimal gave away, always gentler than its giver feared. Found in order, they lead back to the first hour of all, given by a sundial-keeper on a hill who saw his own shadow getting shorter and was afraid of dying. With all fifteen, the third ending (the Sundown Oath) can be sworn.
 
-**Two side challenges, in place of side dungeons.** The **Cartographer's Run**, in Cartographer Zahra Qadim's Map-House on the Glass Flats, and the **Tag-Team Trial**, in Ringmistress Nadira Qorvan's ring in the Afternoon City, where the Hour Twins Tarek and Idris fight as a pair and tag each other in and out.
+**Two side challenges, in place of side dungeons.** The **Cartographer's Run**, in Cartographer Zahra Qadim's Map-House on the Glass Flats, and the **Tag-Team Trial**, in Ringmistress Nadira Qorvan's ring in the Afternoon City, where the Hour Twins Tarek and Idris fight as a pair and tag each other in and out. Tarek, the Dawn-Hand, is the elder by the length of one bell, and came out of his corner first in the same bout, on the same afternoon, for forty years. Idris, the Dusk-Hand, kept count of the bouts: fourteen thousand, six hundred and ten.
+
+**The lost of Rimal.** People go out into the desert and do not come in, and the water-carriers chalk them on a slate in their yard at Bab as-Sa'a and low on the nearest waypoint stone. Eight lots of them are sitting somewhere dry in Rimal: three glass-blower's apprentices who followed a lake that was the sky, two salt-drivers with a camel that had the sense to sit down, a herder with her granddaughter and forty goats, a runner from the Map-House, a salt-raker and his very old and very cross mother, three well-diggers at the bottom of their own hole, a guest who left the wedding by a side door, and two brothers on their way home from the Door. A traveller can share out water and lead them in. When the slate is clean, the water-carriers' jar at every waypoint stone is the traveller's too.
 
 **Winston in Rimal.** He stopped growing the day he walked out of the Hunger, and in Rimal, where time is eaten, he is afraid for the first time (*The Scratched Name*). His errand there is *A Dropped Hour*.
 
@@ -303,6 +305,10 @@ Two in the deeps of each book, rarer than any keeper. Their tracks show only to 
 | III | **Reef Turtle**, then Coral Turtle, then Grandmother of the Reef | a wide flat trail, barnacles scraped off on the stone. *She has watched the second door stand open, and was not impressed.* |
 | IV | **Rime Boar**, then Iron-Tusk Boar, then Boar of the Winter War | split-hoof prints in the frost, a pine gored to the heartwood. *It charged a patrol on the High Pass and kept a helmet.* |
 | IV | **Storm Eagle**, then Thunder Eagle, then Eagle of the High Pass | one grey feather that crackles in your hand. *It nests above the war, where the storms are born.* |
+| V | **Bellshell Snail**, then Bronzeback Snail, then The Bell That Got Away | a silver trail as wide as your hand, the stone under it still humming. *Marrowgate buried its bells in the quarry, and one of them walked out on a snail.* |
+| V | **Knellbird**, then Black-Coat Knellbird, then The One Who Stays Behind | three-toed prints from one blank gravestone to the next. *It comes to every silent funeral and gives one low note when everybody has gone home.* |
+| VI | **Sundial Oryx**, then Hour-Marked Oryx, then The Shadow That Moved | neat pairs of hoofprints in a half circle round nothing at all. *Her horns threw the hour across her back until the great hourglass stopped.* |
+| VI | **Dusk Fennec**, then Violet Fennec, then The Dark That Came at Last | small furred prints round and round the mouth of a burrow. *It meant to get up when it was dark. The afternoon lasted forty years.* |
 
 ### What a Demon raises
 

@@ -228,7 +228,7 @@ On the title screen and in every menu, the stick moves between buttons, **A** pr
 <summary><b>Pets</b></summary>
 
 - 45 species to buy, hatch from eggs, tame or find (beat a beast below a third of its health, then `tame` it).
-- **Beasts only a ranger finds.** Two in the deeps of each of the first four books, from an Ash Stag with ember antlers to a Storm Eagle above the war. A ranger walking the floors may come across their tracks; `track` them to the beast, wear it down and tame it. Nobody else sees the tracks or can tame what made them. They keep their own page in the Lore Book (Wild).
+- **Beasts only a ranger finds.** Two in the deeps of each of the first six books, from an Ash Stag with ember antlers to a Dusk Fennec that slept through a forty-year afternoon. A ranger walking the floors may come across their tracks; `track` them to the beast, wear it down and tame it. Nobody else sees the tracks or can tame what made them. They keep their own page in the Lore Book (Wild).
 - **A Demon raises its own.** Hunger-touched monsters (Book II's, the Abyss's, anything that carries the Hunger's name) sometimes leave a Demon a Hungering Egg. It hatches on Wrath, not on time: it drinks half of every bit you burn on your skills, or `feed` it from what you have. What comes out is a Hunger Imp, a Gnawling or a Shadeling, which only a Demon can raise.
 - Every form has its own colours, and Gilded and Starborn pets have theirs.
 - Pets fight beside you with their own abilities: bites, blinds, burns, heals, shields, stuns and more.
